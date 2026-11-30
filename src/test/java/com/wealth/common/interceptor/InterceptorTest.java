@@ -84,6 +84,8 @@ class InterceptorTest {
 		assertFalse(Interceptor.isPublicEndpoint("/wealth-service/api/v1/internal/usagex/record"));
 		assertTrue(Interceptor.isPublicEndpoint("/wealth-service/api/v1/internal/broker/sync-due"), "service to service, proved by the service key");
 		assertFalse(Interceptor.isPublicEndpoint("/wealth-service/api/v1/internal/brokerx/sync-due"));
+		assertTrue(Interceptor.isPublicEndpoint("/wealth-service/api/v1/internal/gmail/sync-due"), "service to service, proved by the service key");
+		assertFalse(Interceptor.isPublicEndpoint("/wealth-service/api/v1/internal/gmailx/sync-due"));
 	}
 
 	@Test

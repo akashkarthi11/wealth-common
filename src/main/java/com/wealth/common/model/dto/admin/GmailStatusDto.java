@@ -35,6 +35,43 @@ public class GmailStatusDto implements Serializable {
 	private Timestamp lastFiguresAt;
 	private int lastStatementsOpened;
 	private int lastStatementsLocked;
+	// The timed read (alerts and statements): the user's switch, their interval, the intervals an admin allows and whether an admin has the job on (Settings > Environment > Jobs).
+	private boolean autoFetch;
+	private int intervalMinutes;
+	private java.util.List<Integer> intervalOptions = new java.util.ArrayList<>();
+	private boolean jobOn;
+
+	public boolean isAutoFetch() {
+		return autoFetch;
+	}
+
+	public void setAutoFetch(boolean autoFetch) {
+		this.autoFetch = autoFetch;
+	}
+
+	public int getIntervalMinutes() {
+		return intervalMinutes;
+	}
+
+	public void setIntervalMinutes(int intervalMinutes) {
+		this.intervalMinutes = intervalMinutes;
+	}
+
+	public java.util.List<Integer> getIntervalOptions() {
+		return intervalOptions;
+	}
+
+	public void setIntervalOptions(java.util.List<Integer> intervalOptions) {
+		this.intervalOptions = intervalOptions;
+	}
+
+	public boolean isJobOn() {
+		return jobOn;
+	}
+
+	public void setJobOn(boolean jobOn) {
+		this.jobOn = jobOn;
+	}
 
 	public java.util.List<String> getLastBalances() {
 		return lastBalances;
