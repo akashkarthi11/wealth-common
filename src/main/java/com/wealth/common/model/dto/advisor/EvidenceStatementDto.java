@@ -29,6 +29,8 @@ public class EvidenceStatementDto implements Serializable {
 	private BigDecimal sma50;
 	private BigDecimal sma200;
 	private BigDecimal macd;
+	private String gate;
+	private String missing;
 
 	public String getSymbol() {
 		return symbol;
@@ -172,6 +174,22 @@ public class EvidenceStatementDto implements Serializable {
 
 	public void setMacd(BigDecimal macd) {
 		this.macd = macd;
+	}
+
+	public String getGate() {
+		return gate;
+	}
+
+	public void setGate(String gate) {
+		this.gate = gate;
+	}
+
+	public String getMissing() {
+		return missing;
+	}
+
+	public void setMissing(String missing) {
+		this.missing = missing;
 	}
 
 	public String getStatus() {
