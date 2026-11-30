@@ -3,7 +3,7 @@ package com.wealth.common.model.dto.admin;
 import java.io.Serializable;
 import java.sql.Timestamp;
 
-// Where an Angel One price history fetch is, or how it ended: running, the stocks to do, how many are done (processed), how many gave their daily closes, how many failed, the closes newly stored, the most days any stock now has, the newest day and a note.
+// Where an Angel One price history fetch is, or how it ended: running, the stocks to do, how many are done (processed), how many gave their daily closes, how many were already up to date (skipped, no call), how many failed, the closes newly stored, the most days any stock now has, the newest day and a note.
 public class BrokerHistoryResultDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -12,6 +12,7 @@ public class BrokerHistoryResultDto implements Serializable {
 	private int stocks;
 	private int processed;
 	private int fetched;
+	private int skipped;
 	private int failed;
 	private int stored;
 	private int days;
@@ -48,6 +49,14 @@ public class BrokerHistoryResultDto implements Serializable {
 
 	public void setFetched(int fetched) {
 		this.fetched = fetched;
+	}
+
+	public int getSkipped() {
+		return skipped;
+	}
+
+	public void setSkipped(int skipped) {
+		this.skipped = skipped;
 	}
 
 	public int getFailed() {
