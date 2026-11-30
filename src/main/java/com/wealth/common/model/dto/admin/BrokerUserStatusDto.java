@@ -20,9 +20,6 @@ public class BrokerUserStatusDto implements Serializable {
 	private Timestamp checkedAt;
 	private String fetchNote;
 	private Timestamp fetchAt;
-	// The daily closes stored for the user's holdings: the most days any one stock has, and the newest day (null before the first price history fetch).
-	private int historyDays;
-	private Timestamp historyLast;
 
 	public boolean isProviderOn() {
 		return providerOn;
@@ -118,21 +115,5 @@ public class BrokerUserStatusDto implements Serializable {
 
 	public void setFetchAt(Timestamp fetchAt) {
 		this.fetchAt = fetchAt;
-	}
-
-	public int getHistoryDays() {
-		return historyDays;
-	}
-
-	public void setHistoryDays(int historyDays) {
-		this.historyDays = historyDays;
-	}
-
-	public Timestamp getHistoryLast() {
-		return historyLast;
-	}
-
-	public void setHistoryLast(Timestamp historyLast) {
-		this.historyLast = historyLast;
 	}
 }
