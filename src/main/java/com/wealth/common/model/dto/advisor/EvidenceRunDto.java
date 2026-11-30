@@ -17,6 +17,8 @@ public class EvidenceRunDto implements Serializable {
 	private int failed;
 	private int announcements;
 	private int announcementsFailed;
+	private int technicals;
+	private int technicalsSkipped;
 	private String note;
 
 	public boolean isRunning() {
@@ -89,6 +91,22 @@ public class EvidenceRunDto implements Serializable {
 
 	public void setAnnouncementsFailed(int announcementsFailed) {
 		this.announcementsFailed = announcementsFailed;
+	}
+
+	public int getTechnicals() {
+		return technicals;
+	}
+
+	public void setTechnicals(int technicals) {
+		this.technicals = technicals;
+	}
+
+	public int getTechnicalsSkipped() {
+		return technicalsSkipped;
+	}
+
+	public void setTechnicalsSkipped(int technicalsSkipped) {
+		this.technicalsSkipped = technicalsSkipped;
 	}
 
 	public String getNote() {

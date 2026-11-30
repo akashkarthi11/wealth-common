@@ -24,6 +24,11 @@ public class EvidenceStatementDto implements Serializable {
 	private int announcements;
 	private Timestamp newestAnnouncementAt;
 	private String newestAnnouncementCategory;
+	private Timestamp technicalAsOf;
+	private BigDecimal rsi14;
+	private BigDecimal sma50;
+	private BigDecimal sma200;
+	private BigDecimal macd;
 
 	public String getSymbol() {
 		return symbol;
@@ -127,6 +132,46 @@ public class EvidenceStatementDto implements Serializable {
 
 	public void setNewestAnnouncementCategory(String newestAnnouncementCategory) {
 		this.newestAnnouncementCategory = newestAnnouncementCategory;
+	}
+
+	public Timestamp getTechnicalAsOf() {
+		return technicalAsOf;
+	}
+
+	public void setTechnicalAsOf(Timestamp technicalAsOf) {
+		this.technicalAsOf = technicalAsOf;
+	}
+
+	public BigDecimal getRsi14() {
+		return rsi14;
+	}
+
+	public void setRsi14(BigDecimal rsi14) {
+		this.rsi14 = rsi14;
+	}
+
+	public BigDecimal getSma50() {
+		return sma50;
+	}
+
+	public void setSma50(BigDecimal sma50) {
+		this.sma50 = sma50;
+	}
+
+	public BigDecimal getSma200() {
+		return sma200;
+	}
+
+	public void setSma200(BigDecimal sma200) {
+		this.sma200 = sma200;
+	}
+
+	public BigDecimal getMacd() {
+		return macd;
+	}
+
+	public void setMacd(BigDecimal macd) {
+		this.macd = macd;
 	}
 
 	public String getStatus() {
