@@ -40,6 +40,25 @@ public class GmailStatusDto implements Serializable {
 	private int intervalMinutes;
 	private java.util.List<Integer> intervalOptions = new java.util.ArrayList<>();
 	private boolean jobOn;
+	// Every connected mailbox of the user (a user can connect several), and how many they may connect. connected, email, status and checkedAt above describe the first connected one.
+	private java.util.List<GmailMailboxDto> mailboxes = new java.util.ArrayList<>();
+	private int maxMailboxes;
+
+	public java.util.List<GmailMailboxDto> getMailboxes() {
+		return mailboxes;
+	}
+
+	public void setMailboxes(java.util.List<GmailMailboxDto> mailboxes) {
+		this.mailboxes = mailboxes;
+	}
+
+	public int getMaxMailboxes() {
+		return maxMailboxes;
+	}
+
+	public void setMaxMailboxes(int maxMailboxes) {
+		this.maxMailboxes = maxMailboxes;
+	}
 
 	public boolean isAutoFetch() {
 		return autoFetch;

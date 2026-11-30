@@ -8,6 +8,16 @@ public class GmailConnectRequestDto implements Serializable {
 	private static final long serialVersionUID = 1L;
 
 	private String redirectUri;
+	// Which of the user's mailboxes this connects (1 to 5); left out means the first.
+	private Integer slot;
+
+	public Integer getSlot() {
+		return slot;
+	}
+
+	public void setSlot(Integer slot) {
+		this.slot = slot;
+	}
 
 	public String getRedirectUri() {
 		return redirectUri;
