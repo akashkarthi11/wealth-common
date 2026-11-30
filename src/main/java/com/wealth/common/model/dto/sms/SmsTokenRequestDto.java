@@ -8,6 +8,7 @@ public class SmsTokenRequestDto implements Serializable {
 	private static final long serialVersionUID = 1L;
 
 	private String token;
+	private SmsPhoneStatusDto status;
 
 	public String getToken() {
 		return token;
@@ -15,5 +16,13 @@ public class SmsTokenRequestDto implements Serializable {
 
 	public void setToken(String token) {
 		this.token = token;
+	}
+
+	public SmsPhoneStatusDto getStatus() {
+		return status;
+	}
+
+	public void setStatus(SmsPhoneStatusDto status) {
+		this.status = status;
 	}
 }

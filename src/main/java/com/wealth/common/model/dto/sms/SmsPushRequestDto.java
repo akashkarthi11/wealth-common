@@ -10,6 +10,7 @@ public class SmsPushRequestDto implements Serializable {
 
 	private String token;
 	private List<SmsMessageDto> messages;
+	private SmsPhoneStatusDto status;
 
 	public String getToken() {
 		return token;
@@ -25,5 +26,13 @@ public class SmsPushRequestDto implements Serializable {
 
 	public void setMessages(List<SmsMessageDto> messages) {
 		this.messages = messages;
+	}
+
+	public SmsPhoneStatusDto getStatus() {
+		return status;
+	}
+
+	public void setStatus(SmsPhoneStatusDto status) {
+		this.status = status;
 	}
 }

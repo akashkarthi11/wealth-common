@@ -14,6 +14,7 @@ public class SmsDeviceDto implements Serializable {
 	private String lastSeenAt;
 	private int lastRead;
 	private int lastSaved;
+	private SmsPhoneStatusDto status;
 
 	public String getId() {
 		return id;
@@ -69,5 +70,13 @@ public class SmsDeviceDto implements Serializable {
 
 	public void setLastSaved(int lastSaved) {
 		this.lastSaved = lastSaved;
+	}
+
+	public SmsPhoneStatusDto getStatus() {
+		return status;
+	}
+
+	public void setStatus(SmsPhoneStatusDto status) {
+		this.status = status;
 	}
 }
