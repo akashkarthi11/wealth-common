@@ -16,6 +16,9 @@ public class BrokerUserStatusDto implements Serializable {
 	private boolean totpSet;
 	private boolean macSet;
 	private boolean autoFetch;
+	private int intervalMinutes;
+	private java.util.List<Integer> intervalOptions;
+	private boolean jobOn;
 	private String status;
 	private Timestamp checkedAt;
 	private String fetchNote;
@@ -83,6 +86,32 @@ public class BrokerUserStatusDto implements Serializable {
 
 	public void setAutoFetch(boolean autoFetch) {
 		this.autoFetch = autoFetch;
+	}
+
+	public int getIntervalMinutes() {
+		return intervalMinutes;
+	}
+
+	public void setIntervalMinutes(int intervalMinutes) {
+		this.intervalMinutes = intervalMinutes;
+	}
+
+	// The intervals an admin allows (Settings > Environment > Jobs).
+	public java.util.List<Integer> getIntervalOptions() {
+		return intervalOptions;
+	}
+
+	public void setIntervalOptions(java.util.List<Integer> intervalOptions) {
+		this.intervalOptions = intervalOptions;
+	}
+
+	// False when an admin has switched the timed fetch off.
+	public boolean isJobOn() {
+		return jobOn;
+	}
+
+	public void setJobOn(boolean jobOn) {
+		this.jobOn = jobOn;
 	}
 
 	public String getStatus() {

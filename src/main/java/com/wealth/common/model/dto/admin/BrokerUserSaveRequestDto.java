@@ -2,7 +2,7 @@ package com.wealth.common.model.dto.admin;
 
 import java.io.Serializable;
 
-// The user's own Angel One login. A blank value keeps the one saved; autoFetch is the daily fetch for this user.
+// The user's own Angel One login. A blank value keeps the one saved; autoFetch is the market-hours fetch for this user and intervalMinutes how often (0 keeps the saved one).
 public class BrokerUserSaveRequestDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -13,6 +13,7 @@ public class BrokerUserSaveRequestDto implements Serializable {
 	private String totpSecret;
 	private String macAddress;
 	private boolean autoFetch;
+	private int intervalMinutes;
 
 	public String getApiKey() {
 		return apiKey;
@@ -60,5 +61,13 @@ public class BrokerUserSaveRequestDto implements Serializable {
 
 	public void setAutoFetch(boolean autoFetch) {
 		this.autoFetch = autoFetch;
+	}
+
+	public int getIntervalMinutes() {
+		return intervalMinutes;
+	}
+
+	public void setIntervalMinutes(int intervalMinutes) {
+		this.intervalMinutes = intervalMinutes;
 	}
 }
