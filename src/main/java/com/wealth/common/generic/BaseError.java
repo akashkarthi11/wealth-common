@@ -1274,6 +1274,9 @@ public class BaseError {
 	public static final String SMS_PUSH_INVALID = "6078";
 	public static final String SMS_RATE_LIMITED = "6079";
 	public static final String SMS_LABEL_INVALID = "6080";
+	public static final String SMS_SENDER_INVALID = "6081";
+	public static final String SMS_BANK_UNKNOWN = "6082";
+	public static final String SMS_SENDER_NOT_FOUND = "6083";
 	public static final String GMAIL_NOT_CONFIGURED = "6035";
 	public static final String GMAIL_REQUEST_INVALID = "6036";
 	public static final String GMAIL_CONNECT_FAILED = "6037";
