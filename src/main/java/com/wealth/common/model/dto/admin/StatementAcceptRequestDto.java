@@ -11,6 +11,17 @@ public class StatementAcceptRequestDto implements Serializable {
 	// Optional: the account every row belongs to (the user's own). Rows already saved without an account are given it.
 	private String accountId;
 
+	// Optional: the credit card account that receives the repayment for each payment to the card in a bank statement (the user's own).
+	private String cardAccountId;
+
+	public String getCardAccountId() {
+		return cardAccountId;
+	}
+
+	public void setCardAccountId(String cardAccountId) {
+		this.cardAccountId = cardAccountId;
+	}
+
 	public String getAccountId() {
 		return accountId;
 	}
