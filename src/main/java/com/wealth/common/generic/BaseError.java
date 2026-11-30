@@ -1277,6 +1277,14 @@ public class BaseError {
 	public static final String SMS_SENDER_INVALID = "6081";
 	public static final String SMS_BANK_UNKNOWN = "6082";
 	public static final String SMS_SENDER_NOT_FOUND = "6083";
+	public static final String INTEREST_ACCOUNT_INVALID = "6084";
+	public static final String INTEREST_FREQUENCY_INVALID = "6085";
+	public static final String INTEREST_RATE_INVALID = "6086";
+	public static final String INTEREST_DATE_INVALID = "6087";
+	public static final String INTEREST_RATE_FIXED = "6088";
+	public static final String INTEREST_RATE_START_INVALID = "6089";
+	public static final String INTEREST_PAYOUT_INVALID = "6090";
+	public static final String INTEREST_SETTING_INVALID = "6091";
 	public static final String GMAIL_NOT_CONFIGURED = "6035";
 	public static final String GMAIL_REQUEST_INVALID = "6036";
 	public static final String GMAIL_CONNECT_FAILED = "6037";
