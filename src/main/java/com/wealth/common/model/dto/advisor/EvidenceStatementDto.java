@@ -21,6 +21,9 @@ public class EvidenceStatementDto implements Serializable {
 	private BigDecimal totalAssets;
 	private BigDecimal totalEquity;
 	private String status;
+	private int announcements;
+	private Timestamp newestAnnouncementAt;
+	private String newestAnnouncementCategory;
 
 	public String getSymbol() {
 		return symbol;
@@ -100,6 +103,30 @@ public class EvidenceStatementDto implements Serializable {
 
 	public void setTotalEquity(BigDecimal totalEquity) {
 		this.totalEquity = totalEquity;
+	}
+
+	public int getAnnouncements() {
+		return announcements;
+	}
+
+	public void setAnnouncements(int announcements) {
+		this.announcements = announcements;
+	}
+
+	public Timestamp getNewestAnnouncementAt() {
+		return newestAnnouncementAt;
+	}
+
+	public void setNewestAnnouncementAt(Timestamp newestAnnouncementAt) {
+		this.newestAnnouncementAt = newestAnnouncementAt;
+	}
+
+	public String getNewestAnnouncementCategory() {
+		return newestAnnouncementCategory;
+	}
+
+	public void setNewestAnnouncementCategory(String newestAnnouncementCategory) {
+		this.newestAnnouncementCategory = newestAnnouncementCategory;
 	}
 
 	public String getStatus() {
