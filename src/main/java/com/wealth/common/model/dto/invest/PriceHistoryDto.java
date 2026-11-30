@@ -3,7 +3,8 @@ package com.wealth.common.model.dto.invest;
 import java.io.Serializable;
 import java.util.List;
 
-// The Price history screen: every stock that is held and what daily price history is stored for it (an admin sees every stock anyone holds, another user only their own). source = where the daily closes come from; minDays = how many closes make a history long enough
+// The Price history screen: every stock anyone holds and what daily price history is stored for it, the same list for every user. everyone = the caller is an admin (who may fetch or update the history).
+// source = where the daily closes come from; minDays = how many closes make a history long enough
 // for the technical figures (a 200 day average needs 200).
 public class PriceHistoryDto implements Serializable {
 

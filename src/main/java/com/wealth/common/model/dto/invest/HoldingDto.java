@@ -38,6 +38,8 @@ public class HoldingDto implements Serializable {
 	private BigDecimal gainPercent;
 	private Timestamp holdingAsOf;
 	private String status;
+	private String advisorDecision;
+	private Timestamp advisorAt;
 
 	public String getAccountId() {
 		return accountId;
@@ -273,6 +275,22 @@ public class HoldingDto implements Serializable {
 
 	public String getStatus() {
 		return status;
+	}
+
+	public String getAdvisorDecision() {
+		return advisorDecision;
+	}
+
+	public void setAdvisorDecision(String advisorDecision) {
+		this.advisorDecision = advisorDecision;
+	}
+
+	public Timestamp getAdvisorAt() {
+		return advisorAt;
+	}
+
+	public void setAdvisorAt(Timestamp advisorAt) {
+		this.advisorAt = advisorAt;
 	}
 
 	public void setStatus(String status) {
