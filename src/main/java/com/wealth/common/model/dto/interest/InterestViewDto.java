@@ -11,6 +11,7 @@ public class InterestViewDto implements Serializable {
 	private String month;
 	private String today;
 	private List<InterestSourceDto> sources;
+	private List<InterestDayDto> days;
 	private List<InterestUnlinkedDto> unlinked;
 	private List<InterestHistoryDto> history;
 	private List<String> frequencies;
@@ -41,6 +42,14 @@ public class InterestViewDto implements Serializable {
 
 	public void setSources(List<InterestSourceDto> sources) {
 		this.sources = sources;
+	}
+
+	public List<InterestDayDto> getDays() {
+		return days;
+	}
+
+	public void setDays(List<InterestDayDto> days) {
+		this.days = days;
 	}
 
 	public List<InterestUnlinkedDto> getUnlinked() {

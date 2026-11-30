@@ -11,6 +11,9 @@ public class AccountTotalsDto implements Serializable {
 	private BigDecimal investment;
 	private BigDecimal liability;
 	private BigDecimal netWorth;
+	// What the credit cards are billed and not yet billed, added up from the amounts the owner set (a card with none counts as 0)
+	private BigDecimal billed;
+	private BigDecimal unbilled;
 
 	public BigDecimal getCasa() {
 		return casa;
@@ -42,5 +45,21 @@ public class AccountTotalsDto implements Serializable {
 
 	public void setNetWorth(BigDecimal netWorth) {
 		this.netWorth = netWorth;
+	}
+
+	public BigDecimal getBilled() {
+		return billed;
+	}
+
+	public void setBilled(BigDecimal billed) {
+		this.billed = billed;
+	}
+
+	public BigDecimal getUnbilled() {
+		return unbilled;
+	}
+
+	public void setUnbilled(BigDecimal unbilled) {
+		this.unbilled = unbilled;
 	}
 }

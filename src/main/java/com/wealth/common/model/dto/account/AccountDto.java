@@ -26,6 +26,16 @@ public class AccountDto implements Serializable {
 	private Date fdMaturityOn;
 	private String fdPayout;
 	private String fdCompounding;
+	// A card or loan: the bill day and the payment due day the owner set (1 to 31), and the next date of each (YYYY-MM-DD, India time; in a shorter month the last day)
+	private Integer billDay;
+	private Integer dueDay;
+	private String nextBillOn;
+	private String nextDueOn;
+	// A credit card: the limit, the last bill (billed) and what was spent since it (unbilled), and when they were set
+	private BigDecimal creditLimit;
+	private BigDecimal billedAmount;
+	private BigDecimal unbilledAmount;
+	private Timestamp cardAmountsAsOf;
 
 	public String getId() {
 		return id;
@@ -161,5 +171,69 @@ public class AccountDto implements Serializable {
 
 	public void setFdCompounding(String fdCompounding) {
 		this.fdCompounding = fdCompounding;
+	}
+
+	public Integer getBillDay() {
+		return billDay;
+	}
+
+	public void setBillDay(Integer billDay) {
+		this.billDay = billDay;
+	}
+
+	public Integer getDueDay() {
+		return dueDay;
+	}
+
+	public void setDueDay(Integer dueDay) {
+		this.dueDay = dueDay;
+	}
+
+	public String getNextBillOn() {
+		return nextBillOn;
+	}
+
+	public void setNextBillOn(String nextBillOn) {
+		this.nextBillOn = nextBillOn;
+	}
+
+	public String getNextDueOn() {
+		return nextDueOn;
+	}
+
+	public void setNextDueOn(String nextDueOn) {
+		this.nextDueOn = nextDueOn;
+	}
+
+	public BigDecimal getCreditLimit() {
+		return creditLimit;
+	}
+
+	public void setCreditLimit(BigDecimal creditLimit) {
+		this.creditLimit = creditLimit;
+	}
+
+	public BigDecimal getBilledAmount() {
+		return billedAmount;
+	}
+
+	public void setBilledAmount(BigDecimal billedAmount) {
+		this.billedAmount = billedAmount;
+	}
+
+	public BigDecimal getUnbilledAmount() {
+		return unbilledAmount;
+	}
+
+	public void setUnbilledAmount(BigDecimal unbilledAmount) {
+		this.unbilledAmount = unbilledAmount;
+	}
+
+	public Timestamp getCardAmountsAsOf() {
+		return cardAmountsAsOf;
+	}
+
+	public void setCardAmountsAsOf(Timestamp cardAmountsAsOf) {
+		this.cardAmountsAsOf = cardAmountsAsOf;
 	}
 }
