@@ -38,6 +38,8 @@ public class AccountDto implements Serializable {
 	private Timestamp cardAmountsAsOf;
 	// true when the billed and unbilled amounts are rolled forward from the day they were set (spends, payments and bill days since)
 	private boolean cardAmountsRolled;
+	// a savings account the bank shows together with a credit card: that card's account id (the balance counts only what is above the card's available credit)
+	private String combinedCardId;
 
 	public String getId() {
 		return id;
@@ -237,6 +239,14 @@ public class AccountDto implements Serializable {
 
 	public void setCardAmountsAsOf(Timestamp cardAmountsAsOf) {
 		this.cardAmountsAsOf = cardAmountsAsOf;
+	}
+
+	public String getCombinedCardId() {
+		return combinedCardId;
+	}
+
+	public void setCombinedCardId(String combinedCardId) {
+		this.combinedCardId = combinedCardId;
 	}
 
 	public boolean isCardAmountsRolled() {
