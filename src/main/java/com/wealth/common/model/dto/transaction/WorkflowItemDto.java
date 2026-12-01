@@ -19,7 +19,17 @@ public class WorkflowItemDto implements Serializable {
 	private String direction;
 	private String accountId;
 	private String account;
+	// The last digits of the account the bank's text named, when the reader could not place it; helps the user choose.
+	private String accountHint;
 	private List<TransactionDto> candidates = new ArrayList<>();
+
+	public String getAccountHint() {
+		return accountHint;
+	}
+
+	public void setAccountHint(String accountHint) {
+		this.accountHint = accountHint;
+	}
 
 	public String getId() {
 		return id;
