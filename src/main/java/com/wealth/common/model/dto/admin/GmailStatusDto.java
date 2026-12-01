@@ -31,6 +31,8 @@ public class GmailStatusDto implements Serializable {
 	// statements, each with when it was read. Empty before the first read.
 	private java.util.List<String> lastBalances = new java.util.ArrayList<>();
 	private Timestamp lastBalancesAt;
+	// The bank mails the last alert read did not turn into a transaction (subject lines).
+	private java.util.List<String> lastUnread = new java.util.ArrayList<>();
 	private java.util.List<String> lastFigures = new java.util.ArrayList<>();
 	private Timestamp lastFiguresAt;
 	private int lastStatementsOpened;
@@ -90,6 +92,14 @@ public class GmailStatusDto implements Serializable {
 
 	public void setJobOn(boolean jobOn) {
 		this.jobOn = jobOn;
+	}
+
+	public java.util.List<String> getLastUnread() {
+		return lastUnread;
+	}
+
+	public void setLastUnread(java.util.List<String> lastUnread) {
+		this.lastUnread = lastUnread;
 	}
 
 	public java.util.List<String> getLastBalances() {

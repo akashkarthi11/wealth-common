@@ -67,6 +67,17 @@ public class GmailFetchResultDto implements Serializable {
 		this.skipped = skipped;
 	}
 
+	// Mails from the bank that were not turned into a transaction (subject lines, newest first, at most 10): a wording the reader does not know, or a mail the search did not take. Never silent.
+	private List<String> unread = new java.util.ArrayList<>();
+
+	public List<String> getUnread() {
+		return unread;
+	}
+
+	public void setUnread(List<String> unread) {
+		this.unread = unread;
+	}
+
 	public List<String> getBalancesSeen() {
 		return balancesSeen;
 	}

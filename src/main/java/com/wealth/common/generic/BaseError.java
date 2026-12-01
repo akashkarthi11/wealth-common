@@ -1295,6 +1295,7 @@ public class BaseError {
 	public static final String BILL_SUBSCRIPTION_EXISTS = "6099";
 	public static final String BILL_SUBSCRIPTION_NOT_FOUND = "6100";
 	public static final String BROKER_SIGN_IN_NEEDED = "6101";
+	public static final String HISTORY_FROM_INVALID = "6102";
 	public static final String GMAIL_NOT_CONFIGURED = "6035";
 	public static final String GMAIL_REQUEST_INVALID = "6036";
 	public static final String GMAIL_CONNECT_FAILED = "6037";
