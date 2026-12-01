@@ -1290,6 +1290,10 @@ public class BaseError {
 	public static final String REPAYMENT_INVALID = "6094";
 	public static final String ALIAS_INVALID = "6095";
 	public static final String ALIAS_TAKEN = "6096";
+	public static final String BILL_ALERT_NOT_FOUND = "6097";
+	public static final String BILL_SUBSCRIPTION_INVALID = "6098";
+	public static final String BILL_SUBSCRIPTION_EXISTS = "6099";
+	public static final String BILL_SUBSCRIPTION_NOT_FOUND = "6100";
 	public static final String GMAIL_NOT_CONFIGURED = "6035";
 	public static final String GMAIL_REQUEST_INVALID = "6036";
 	public static final String GMAIL_CONNECT_FAILED = "6037";

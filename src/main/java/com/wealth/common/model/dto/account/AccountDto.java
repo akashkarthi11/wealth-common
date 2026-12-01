@@ -36,6 +36,8 @@ public class AccountDto implements Serializable {
 	private BigDecimal billedAmount;
 	private BigDecimal unbilledAmount;
 	private Timestamp cardAmountsAsOf;
+	// true when the billed and unbilled amounts are rolled forward from the day they were set (spends, payments and bill days since)
+	private boolean cardAmountsRolled;
 
 	public String getId() {
 		return id;
@@ -235,5 +237,13 @@ public class AccountDto implements Serializable {
 
 	public void setCardAmountsAsOf(Timestamp cardAmountsAsOf) {
 		this.cardAmountsAsOf = cardAmountsAsOf;
+	}
+
+	public boolean isCardAmountsRolled() {
+		return cardAmountsRolled;
+	}
+
+	public void setCardAmountsRolled(boolean cardAmountsRolled) {
+		this.cardAmountsRolled = cardAmountsRolled;
 	}
 }
