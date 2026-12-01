@@ -13,6 +13,8 @@ public class BankImportResultDto implements Serializable {
 	private int repeated;
 	// Lines already imported without an account that now got one (repeated lines are counted in repeated too).
 	private int mapped;
+	// Lines that were already stored (the same payment) where this line gave the stored transaction a detail it did not have: the account, the exact time or the description.
+	private int filled;
 
 	public int getStored() {
 		return stored;
@@ -36,6 +38,14 @@ public class BankImportResultDto implements Serializable {
 
 	public void setReview(int review) {
 		this.review = review;
+	}
+
+	public int getFilled() {
+		return filled;
+	}
+
+	public void setFilled(int filled) {
+		this.filled = filled;
 	}
 
 	public int getMapped() {

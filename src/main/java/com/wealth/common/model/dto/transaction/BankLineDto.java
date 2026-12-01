@@ -21,6 +21,16 @@ public class BankLineDto implements Serializable {
 	private boolean suspicious;
 	// The account the user chose for the line; checked to be theirs. Without it the account is found from the bank and the last digits.
 	private String accountId;
+	// The exact time the source knows (an ISO instant such as 2026-12-01T10:15:30Z: the arrival of a bank SMS or mail); null for a statement row, which only has a day.
+	private String occurredAt;
+
+	public String getOccurredAt() {
+		return occurredAt;
+	}
+
+	public void setOccurredAt(String occurredAt) {
+		this.occurredAt = occurredAt;
+	}
 
 	public String getAccountId() {
 		return accountId;
