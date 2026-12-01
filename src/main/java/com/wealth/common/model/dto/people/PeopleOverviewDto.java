@@ -15,6 +15,8 @@ public class PeopleOverviewDto implements Serializable {
 	private List<PersonDto> people = new ArrayList<>();
 	private List<BillSplitDto> splits = new ArrayList<>();
 	private List<SuggestionDto> suggestions = new ArrayList<>();
+	// Money that came in from a person who owes the user, waiting for Yes or No
+	private List<PossibleRepaymentDto> possibleRepayments = new ArrayList<>();
 	private Timestamp fetchedAt;
 	private boolean stale;
 
@@ -80,5 +82,13 @@ public class PeopleOverviewDto implements Serializable {
 
 	public void setStale(boolean stale) {
 		this.stale = stale;
+	}
+
+	public List<PossibleRepaymentDto> getPossibleRepayments() {
+		return possibleRepayments;
+	}
+
+	public void setPossibleRepayments(List<PossibleRepaymentDto> possibleRepayments) {
+		this.possibleRepayments = possibleRepayments;
 	}
 }

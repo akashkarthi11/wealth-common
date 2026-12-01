@@ -1287,6 +1287,9 @@ public class BaseError {
 	public static final String INTEREST_SETTING_INVALID = "6091";
 	public static final String ACCOUNT_BILLING_INVALID = "6092";
 	public static final String ACCOUNT_CARD_INVALID = "6093";
+	public static final String REPAYMENT_INVALID = "6094";
+	public static final String ALIAS_INVALID = "6095";
+	public static final String ALIAS_TAKEN = "6096";
 	public static final String GMAIL_NOT_CONFIGURED = "6035";
 	public static final String GMAIL_REQUEST_INVALID = "6036";
 	public static final String GMAIL_CONNECT_FAILED = "6037";
