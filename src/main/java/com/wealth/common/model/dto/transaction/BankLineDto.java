@@ -23,6 +23,16 @@ public class BankLineDto implements Serializable {
 	private String accountId;
 	// The exact time the source knows (an ISO instant such as 2026-12-01T10:15:30Z: the arrival of a bank SMS or mail); null for a statement row, which only has a day.
 	private String occurredAt;
+	// The account balance the source stated after this transaction (a bank SMS's "Avl Bal"); null when it gave none.
+	private BigDecimal balance;
+
+	public BigDecimal getBalance() {
+		return balance;
+	}
+
+	public void setBalance(BigDecimal balance) {
+		this.balance = balance;
+	}
 
 	public String getOccurredAt() {
 		return occurredAt;
