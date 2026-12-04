@@ -16,6 +16,8 @@ public class TransactionDto implements Serializable {
 	private String accountId;
 	private String account;
 	private String occurredOn;
+	// The exact time with seconds (ISO, UTC) when the source knew it (a bank SMS or mail); null for a statement row and for transactions saved before the column existed.
+	private String occurredAt;
 	private String externalRef;
 	private String reviewStatus;
 	private String duplicateOf;
@@ -87,6 +89,14 @@ public class TransactionDto implements Serializable {
 
 	public void setOccurredOn(String occurredOn) {
 		this.occurredOn = occurredOn;
+	}
+
+	public String getOccurredAt() {
+		return occurredAt;
+	}
+
+	public void setOccurredAt(String occurredAt) {
+		this.occurredAt = occurredAt;
 	}
 
 	public String getExternalRef() {
