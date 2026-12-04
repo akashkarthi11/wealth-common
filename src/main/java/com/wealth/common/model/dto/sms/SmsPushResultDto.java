@@ -12,6 +12,8 @@ public class SmsPushResultDto implements Serializable {
 	private int duplicates;
 	private int review;
 	private int skipped;
+	// Due notices (a card bill, an EMI, an autopay) noted on the Bills screen.
+	private int bills;
 
 	public int getRead() {
 		return read;
@@ -47,6 +49,14 @@ public class SmsPushResultDto implements Serializable {
 
 	public int getSkipped() {
 		return skipped;
+	}
+
+	public int getBills() {
+		return bills;
+	}
+
+	public void setBills(int bills) {
+		this.bills = bills;
 	}
 
 	public void setSkipped(int skipped) {
