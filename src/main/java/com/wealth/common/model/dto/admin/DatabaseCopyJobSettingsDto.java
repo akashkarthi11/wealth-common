@@ -2,13 +2,23 @@ package com.wealth.common.model.dto.admin;
 
 import java.io.Serializable;
 
-// The settings of the standby database copy job, kept in Settings > Environment. cron: the six-field Spring cron the job runs on (IST). customised: differs from the deployed default.
+// The settings of the standby database copy job, kept in Settings > Environment. enabled: the job is on. cron: the six-field Spring cron the job runs on (IST). customised: differs from the deployed default.
 public class DatabaseCopyJobSettingsDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 
+	// Defaults true so a row saved before this field existed (enabled absent from its JSON) still deserialises as on.
+	private boolean enabled = true;
 	private String cron;
 	private boolean customised;
+
+	public boolean isEnabled() {
+		return enabled;
+	}
+
+	public void setEnabled(boolean enabled) {
+		this.enabled = enabled;
+	}
 
 	public String getCron() {
 		return cron;
