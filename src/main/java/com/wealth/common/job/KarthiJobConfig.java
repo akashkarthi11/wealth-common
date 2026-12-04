@@ -47,11 +47,15 @@ public class KarthiJobConfig {
 	  }
 	  
 	  @Bean
-	  public ThreadPoolTaskExecutor threadPoolTaskExecutor() {
+	  public ThreadPoolTaskExecutor threadPoolTaskExecutor(@Value("${karthi.job.pool.core:150}") int core, @Value("${karthi.job.pool.max:300}") int max,
+			  @Value("${karthi.job.pool.queue:300}") int queue) {
 		    ThreadPoolTaskExecutor threadPoolTaskExecutor = new ThreadPoolTaskExecutor();
-		    threadPoolTaskExecutor.setCorePoolSize(150);
-		    threadPoolTaskExecutor.setMaxPoolSize(300);
-		    threadPoolTaskExecutor.setQueueCapacity(300);
+		    threadPoolTaskExecutor.setCorePoolSize(core);
+		    threadPoolTaskExecutor.setMaxPoolSize(Math.max(core, max));
+		    threadPoolTaskExecutor.setQueueCapacity(queue);
+		    // Idle threads end after a minute, so the pool does not keep its core size once the runs are done.
+		    threadPoolTaskExecutor.setAllowCoreThreadTimeOut(true);
+		    threadPoolTaskExecutor.setKeepAliveSeconds(60);
 		    threadPoolTaskExecutor.setThreadNamePrefix("karthi-job-");
 		    threadPoolTaskExecutor.setWaitForTasksToCompleteOnShutdown(true);
 		    threadPoolTaskExecutor.setAwaitTerminationSeconds(30);
