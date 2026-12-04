@@ -18,6 +18,25 @@ public class LendViewDto implements Serializable {
 	private String asOf;
 	private List<LendViewItemDto> items = new ArrayList<>();
 	private List<LendViewRequestRowDto> requests = new ArrayList<>();
+	// Where the person can pay: the owner's UPI ID and name, set only when the owner saved a UPI ID.
+	private String payUpiId;
+	private String payName;
+
+	public String getPayUpiId() {
+		return payUpiId;
+	}
+
+	public void setPayUpiId(String payUpiId) {
+		this.payUpiId = payUpiId;
+	}
+
+	public String getPayName() {
+		return payName;
+	}
+
+	public void setPayName(String payName) {
+		this.payName = payName;
+	}
 
 	public String getName() {
 		return name;
