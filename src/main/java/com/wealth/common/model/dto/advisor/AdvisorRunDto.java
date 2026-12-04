@@ -20,6 +20,9 @@ public class AdvisorRunDto implements Serializable {
 	private boolean running;
 	private String note;
 	private List<AdvisorMessageDto> messages;
+	private Integer confidence;
+	private String biggestRisk;
+	private List<AdvisorEvidenceTagDto> evidenceTags;
 
 	public String getSymbol() {
 		return symbol;
@@ -115,5 +118,29 @@ public class AdvisorRunDto implements Serializable {
 
 	public void setMessages(List<AdvisorMessageDto> messages) {
 		this.messages = messages;
+	}
+
+	public Integer getConfidence() {
+		return confidence;
+	}
+
+	public void setConfidence(Integer confidence) {
+		this.confidence = confidence;
+	}
+
+	public String getBiggestRisk() {
+		return biggestRisk;
+	}
+
+	public void setBiggestRisk(String biggestRisk) {
+		this.biggestRisk = biggestRisk;
+	}
+
+	public List<AdvisorEvidenceTagDto> getEvidenceTags() {
+		return evidenceTags;
+	}
+
+	public void setEvidenceTags(List<AdvisorEvidenceTagDto> evidenceTags) {
+		this.evidenceTags = evidenceTags;
 	}
 }

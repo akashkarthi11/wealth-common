@@ -2,6 +2,7 @@ package com.wealth.common.model.dto.advisor;
 
 import java.io.Serializable;
 import java.sql.Timestamp;
+import java.util.List;
 
 // One stock the user holds with its newest Stock Advisor run: status (queued, running, completed, failed, partially_completed or null when never run), step = steps done of totalSteps, the decision (BUY, HOLD, SELL or DATA REQUIRED) and the summary once completed, running = the server is advancing it now.
 public class AdvisorStockDto implements Serializable {
@@ -19,6 +20,10 @@ public class AdvisorStockDto implements Serializable {
 	private String summary;
 	private String lastError;
 	private boolean running;
+	// the CIO's own confidence (0-100) and biggest risk for this decision; null until the run has a completed report, and null for a report saved before this field existed.
+	private Integer confidence;
+	private String biggestRisk;
+	private List<AdvisorEvidenceTagDto> evidenceTags;
 
 	public String getSymbol() {
 		return symbol;
@@ -106,5 +111,29 @@ public class AdvisorStockDto implements Serializable {
 
 	public void setRunning(boolean running) {
 		this.running = running;
+	}
+
+	public Integer getConfidence() {
+		return confidence;
+	}
+
+	public void setConfidence(Integer confidence) {
+		this.confidence = confidence;
+	}
+
+	public String getBiggestRisk() {
+		return biggestRisk;
+	}
+
+	public void setBiggestRisk(String biggestRisk) {
+		this.biggestRisk = biggestRisk;
+	}
+
+	public List<AdvisorEvidenceTagDto> getEvidenceTags() {
+		return evidenceTags;
+	}
+
+	public void setEvidenceTags(List<AdvisorEvidenceTagDto> evidenceTags) {
+		this.evidenceTags = evidenceTags;
 	}
 }
