@@ -11,6 +11,15 @@ public class ProfileSaveRequestDto implements Serializable {
 	private String mobile;
 	private String dateFormat;
 	private String homeScreen;
+	private String upiId;
+
+	public String getUpiId() {
+		return upiId;
+	}
+
+	public void setUpiId(String upiId) {
+		this.upiId = upiId;
+	}
 
 	public String getDisplayName() {
 		return displayName;
