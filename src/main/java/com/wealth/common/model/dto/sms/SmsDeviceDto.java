@@ -15,6 +15,9 @@ public class SmsDeviceDto implements Serializable {
 	private int lastRead;
 	private int lastSaved;
 	private SmsPhoneStatusDto status;
+	// Reminders this phone sent since the start of today (IST) and when it last sent one.
+	private int sentToday;
+	private String lastSentAt;
 
 	public String getId() {
 		return id;
@@ -70,6 +73,22 @@ public class SmsDeviceDto implements Serializable {
 
 	public void setLastSaved(int lastSaved) {
 		this.lastSaved = lastSaved;
+	}
+
+	public int getSentToday() {
+		return sentToday;
+	}
+
+	public void setSentToday(int sentToday) {
+		this.sentToday = sentToday;
+	}
+
+	public String getLastSentAt() {
+		return lastSentAt;
+	}
+
+	public void setLastSentAt(String lastSentAt) {
+		this.lastSentAt = lastSentAt;
 	}
 
 	public SmsPhoneStatusDto getStatus() {

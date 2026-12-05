@@ -13,6 +13,8 @@ public class SmsPhoneStatusDto implements Serializable {
 	private String lastSeen;
 	private String lastSync;
 	private String reportedAt;
+	// Whether the app may send SMS (the permission is granted); null from an app build that does not say.
+	private Boolean canSend;
 
 	public String getAppVersion() {
 		return appVersion;
@@ -52,6 +54,14 @@ public class SmsPhoneStatusDto implements Serializable {
 
 	public void setLastSync(String lastSync) {
 		this.lastSync = lastSync;
+	}
+
+	public Boolean getCanSend() {
+		return canSend;
+	}
+
+	public void setCanSend(Boolean canSend) {
+		this.canSend = canSend;
 	}
 
 	public String getReportedAt() {

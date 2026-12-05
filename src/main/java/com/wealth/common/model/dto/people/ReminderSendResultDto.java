@@ -11,6 +11,8 @@ public class ReminderSendResultDto implements Serializable {
 
 	private boolean configured;
 	private int sent;
+	// SMS: how many reminders were queued for the phone (0 or 1 for one person).
+	private int queued;
 	private List<ReminderOutcomeDto> outcomes = new ArrayList<>();
 
 	public boolean isConfigured() {
@@ -27,6 +29,14 @@ public class ReminderSendResultDto implements Serializable {
 
 	public void setSent(int sent) {
 		this.sent = sent;
+	}
+
+	public int getQueued() {
+		return queued;
+	}
+
+	public void setQueued(int queued) {
+		this.queued = queued;
 	}
 
 	public List<ReminderOutcomeDto> getOutcomes() {

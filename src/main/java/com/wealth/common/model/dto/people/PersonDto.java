@@ -26,6 +26,12 @@ public class PersonDto implements Serializable {
 	private String mobile;
 	private String email;
 	private Timestamp lastRemindedAt;
+	// The newest SMS reminder: when it went out (null while waiting), its state (queued, taken, sent, failed, cancelled), the reason when it failed, and how many wait for the phone.
+	private Timestamp lastSmsAt;
+	private String lastSmsStatus;
+	private String lastSmsError;
+	private String lastSmsId;
+	private int smsQueued;
 	private BigDecimal lent;
 	private BigDecimal repaid;
 	private BigDecimal interest;
@@ -166,6 +172,46 @@ public class PersonDto implements Serializable {
 
 	public void setLastRemindedAt(Timestamp lastRemindedAt) {
 		this.lastRemindedAt = lastRemindedAt;
+	}
+
+	public Timestamp getLastSmsAt() {
+		return lastSmsAt;
+	}
+
+	public void setLastSmsAt(Timestamp lastSmsAt) {
+		this.lastSmsAt = lastSmsAt;
+	}
+
+	public String getLastSmsStatus() {
+		return lastSmsStatus;
+	}
+
+	public void setLastSmsStatus(String lastSmsStatus) {
+		this.lastSmsStatus = lastSmsStatus;
+	}
+
+	public String getLastSmsError() {
+		return lastSmsError;
+	}
+
+	public void setLastSmsError(String lastSmsError) {
+		this.lastSmsError = lastSmsError;
+	}
+
+	public String getLastSmsId() {
+		return lastSmsId;
+	}
+
+	public void setLastSmsId(String lastSmsId) {
+		this.lastSmsId = lastSmsId;
+	}
+
+	public int getSmsQueued() {
+		return smsQueued;
+	}
+
+	public void setSmsQueued(int smsQueued) {
+		this.smsQueued = smsQueued;
 	}
 
 	public BigDecimal getLent() {

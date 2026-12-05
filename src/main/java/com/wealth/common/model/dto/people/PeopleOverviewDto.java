@@ -21,6 +21,8 @@ public class PeopleOverviewDto implements Serializable {
 	private boolean stale;
 	// Whether the server can send email reminders (an email sender is set).
 	private boolean emailReminders;
+	// Whether a phone that can send SMS checked in recently, so the SMS reminder button can work.
+	private boolean smsReady;
 
 	public String getAsOf() {
 		return asOf;
@@ -76,6 +78,14 @@ public class PeopleOverviewDto implements Serializable {
 
 	public void setEmailReminders(boolean emailReminders) {
 		this.emailReminders = emailReminders;
+	}
+
+	public boolean isSmsReady() {
+		return smsReady;
+	}
+
+	public void setSmsReady(boolean smsReady) {
+		this.smsReady = smsReady;
 	}
 
 	public Timestamp getFetchedAt() {

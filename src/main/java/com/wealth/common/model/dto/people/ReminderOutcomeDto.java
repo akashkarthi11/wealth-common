@@ -2,7 +2,7 @@ package com.wealth.common.model.dto.people;
 
 import java.io.Serializable;
 
-// What happened for one person: sent, already_today, no_email, nothing_owed, failed or limit.
+// What happened for one person: sent, queued (SMS), already_today, no_email, no_mobile, nothing_owed, phone_offline, daily_limit, failed or limit. id is the queued SMS's id.
 public class ReminderOutcomeDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -10,6 +10,7 @@ public class ReminderOutcomeDto implements Serializable {
 	private String personId;
 	private String name;
 	private String status;
+	private String id;
 
 	public String getPersonId() {
 		return personId;
@@ -25,6 +26,14 @@ public class ReminderOutcomeDto implements Serializable {
 
 	public void setName(String name) {
 		this.name = name;
+	}
+
+	public String getId() {
+		return id;
+	}
+
+	public void setId(String id) {
+		this.id = id;
 	}
 
 	public String getStatus() {
