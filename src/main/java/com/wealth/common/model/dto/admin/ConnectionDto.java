@@ -81,6 +81,8 @@ public class ConnectionDto implements Serializable {
 	private String secondUsername;
 	private String secondStatus;
 	private boolean secondServing;
+	// The Redis answer only: whether the second Redis is switched on.
+	private boolean secondEnabled = true;
 
 	public String getSecondUrl() {
 		return secondUrl;
@@ -112,6 +114,14 @@ public class ConnectionDto implements Serializable {
 
 	public void setSecondServing(boolean secondServing) {
 		this.secondServing = secondServing;
+	}
+
+	public boolean isSecondEnabled() {
+		return secondEnabled;
+	}
+
+	public void setSecondEnabled(boolean secondEnabled) {
+		this.secondEnabled = secondEnabled;
 	}
 
 	public int getRefreshSeconds() {
