@@ -11,6 +11,16 @@ public class DatabaseCopyJobSettingsDto implements Serializable {
 	private boolean enabled = true;
 	private String cron;
 	private boolean customised;
+	// Where the copy goes: standby (the first standby), second (the second standby) or both. Absent in an older saved row, so it reads as both.
+	private String target = "both";
+
+	public String getTarget() {
+		return target;
+	}
+
+	public void setTarget(String target) {
+		this.target = target;
+	}
 
 	public boolean isEnabled() {
 		return enabled;
