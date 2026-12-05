@@ -23,6 +23,9 @@ public class PersonDto implements Serializable {
 	private BigDecimal annualRate;
 	private String status;
 	private String note;
+	private String mobile;
+	private String email;
+	private Timestamp lastRemindedAt;
 	private BigDecimal lent;
 	private BigDecimal repaid;
 	private BigDecimal interest;
@@ -139,6 +142,30 @@ public class PersonDto implements Serializable {
 
 	public void setNote(String note) {
 		this.note = note;
+	}
+
+	public String getMobile() {
+		return mobile;
+	}
+
+	public void setMobile(String mobile) {
+		this.mobile = mobile;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+
+	public Timestamp getLastRemindedAt() {
+		return lastRemindedAt;
+	}
+
+	public void setLastRemindedAt(Timestamp lastRemindedAt) {
+		this.lastRemindedAt = lastRemindedAt;
 	}
 
 	public BigDecimal getLent() {

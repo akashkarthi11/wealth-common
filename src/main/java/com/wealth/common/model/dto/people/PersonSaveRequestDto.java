@@ -2,7 +2,7 @@ package com.wealth.common.model.dto.people;
 
 import java.io.Serializable;
 
-// Adds a person (no personId) or changes one: only the fields that are sent change (null = unchanged; for dueOn, annualRate and note an empty text clears it). annualRate is a percentage a year (12 is 12 %), worked out daily. dryRun stores nothing.
+// Adds a person (no personId) or changes one: only the fields that are sent change (null = unchanged; for dueOn, annualRate, note, mobile and email an empty text clears it). annualRate is a percentage a year (12 is 12 %), worked out daily. dryRun stores nothing.
 public class PersonSaveRequestDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -14,6 +14,8 @@ public class PersonSaveRequestDto implements Serializable {
 	private String annualRate;
 	private String status;
 	private String note;
+	private String mobile;
+	private String email;
 	private Boolean hidden;
 	private Boolean dryRun;
 
@@ -71,6 +73,22 @@ public class PersonSaveRequestDto implements Serializable {
 
 	public void setNote(String note) {
 		this.note = note;
+	}
+
+	public String getMobile() {
+		return mobile;
+	}
+
+	public void setMobile(String mobile) {
+		this.mobile = mobile;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
 	}
 
 	public Boolean getHidden() {

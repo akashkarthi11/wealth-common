@@ -19,6 +19,8 @@ public class PeopleOverviewDto implements Serializable {
 	private List<PossibleRepaymentDto> possibleRepayments = new ArrayList<>();
 	private Timestamp fetchedAt;
 	private boolean stale;
+	// Whether the server can send email reminders (an email sender is set).
+	private boolean emailReminders;
 
 	public String getAsOf() {
 		return asOf;
@@ -66,6 +68,14 @@ public class PeopleOverviewDto implements Serializable {
 
 	public void setSuggestions(List<SuggestionDto> suggestions) {
 		this.suggestions = suggestions;
+	}
+
+	public boolean isEmailReminders() {
+		return emailReminders;
+	}
+
+	public void setEmailReminders(boolean emailReminders) {
+		this.emailReminders = emailReminders;
 	}
 
 	public Timestamp getFetchedAt() {
