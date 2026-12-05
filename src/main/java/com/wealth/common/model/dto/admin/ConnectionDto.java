@@ -76,6 +76,44 @@ public class ConnectionDto implements Serializable {
 		this.passwordSet = passwordSet;
 	}
 
+	// The Postgres standby answer only: the second standby's address, login, status (UP, DOWN, NOT_CONFIGURED) and whether the BSS serves from it now. secondUrl is blank when there is none.
+	private String secondUrl;
+	private String secondUsername;
+	private String secondStatus;
+	private boolean secondServing;
+
+	public String getSecondUrl() {
+		return secondUrl;
+	}
+
+	public void setSecondUrl(String secondUrl) {
+		this.secondUrl = secondUrl;
+	}
+
+	public String getSecondUsername() {
+		return secondUsername;
+	}
+
+	public void setSecondUsername(String secondUsername) {
+		this.secondUsername = secondUsername;
+	}
+
+	public String getSecondStatus() {
+		return secondStatus;
+	}
+
+	public void setSecondStatus(String secondStatus) {
+		this.secondStatus = secondStatus;
+	}
+
+	public boolean isSecondServing() {
+		return secondServing;
+	}
+
+	public void setSecondServing(boolean secondServing) {
+		this.secondServing = secondServing;
+	}
+
 	public int getRefreshSeconds() {
 		return refreshSeconds;
 	}
