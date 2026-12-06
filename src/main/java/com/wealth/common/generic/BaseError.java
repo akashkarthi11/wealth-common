@@ -1303,6 +1303,8 @@ public class BaseError {
 	public static final String GMAIL_FETCH_FAILED = "6039";
 	public static final String KAFKA_CLUSTER_INVALID = "6103";
 	public static final String KAFKA_CLUSTER_NOT_FOUND = "6104";
+	public static final String CLAUDE_WORK_INVALID = "6105";
+	public static final String CLAUDE_WORK_QUEUE_FULL = "6106";
 	
 //		public static final String DIRECT_DEBITS_NOT_FOUND_FOR_STATUS = "2132";
 //		public static final String DATE_NOT_FOUND = "2133";
