@@ -21,6 +21,16 @@ public class LendViewDto implements Serializable {
 	// Where the person can pay: the owner's UPI ID and name, set only when the owner saved a UPI ID.
 	private String payUpiId;
 	private String payName;
+	// The owner's display name only, so an outsider sees who is asking; null when the owner has none.
+	private String ownerName;
+
+	public String getOwnerName() {
+		return ownerName;
+	}
+
+	public void setOwnerName(String ownerName) {
+		this.ownerName = ownerName;
+	}
 
 	public String getPayUpiId() {
 		return payUpiId;

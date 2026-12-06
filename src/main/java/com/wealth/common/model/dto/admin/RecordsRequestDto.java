@@ -8,6 +8,16 @@ public class RecordsRequestDto implements Serializable {
 
 	// Optional search text; matches the record's name or key.
 	private String q;
+	// Optional record id: returns that one record with its saved data; without it the list carries no data.
+	private String id;
+
+	public String getId() {
+		return id;
+	}
+
+	public void setId(String id) {
+		this.id = id;
+	}
 
 	public String getQ() {
 		return q;
