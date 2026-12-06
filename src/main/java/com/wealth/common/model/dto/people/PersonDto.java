@@ -32,6 +32,8 @@ public class PersonDto implements Serializable {
 	private String lastSmsError;
 	private String lastSmsId;
 	private int smsQueued;
+	// The day (yyyy-MM-dd, IST) a held-back SMS reminder will be sent; null when none is waiting for a day.
+	private String smsSendOn;
 	private BigDecimal lent;
 	private BigDecimal repaid;
 	private BigDecimal interest;
@@ -212,6 +214,14 @@ public class PersonDto implements Serializable {
 
 	public void setSmsQueued(int smsQueued) {
 		this.smsQueued = smsQueued;
+	}
+
+	public String getSmsSendOn() {
+		return smsSendOn;
+	}
+
+	public void setSmsSendOn(String smsSendOn) {
+		this.smsSendOn = smsSendOn;
 	}
 
 	public BigDecimal getLent() {
