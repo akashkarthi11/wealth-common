@@ -17,6 +17,7 @@ public class LifePlanDto implements Serializable {
 	private String summary;
 	private String note;
 	private List<LifeStepDto> steps = new ArrayList<>();
+	private List<LifeInsightDto> insights = new ArrayList<>();
 
 	public String getStatus() {
 		return status;
@@ -72,5 +73,13 @@ public class LifePlanDto implements Serializable {
 
 	public void setSteps(List<LifeStepDto> steps) {
 		this.steps = steps;
+	}
+
+	public List<LifeInsightDto> getInsights() {
+		return insights;
+	}
+
+	public void setInsights(List<LifeInsightDto> insights) {
+		this.insights = insights;
 	}
 }
