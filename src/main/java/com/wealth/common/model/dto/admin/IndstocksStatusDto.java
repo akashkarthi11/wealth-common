@@ -3,13 +3,17 @@ package com.wealth.common.model.dto.admin;
 import java.io.Serializable;
 import java.sql.Timestamp;
 
-// The signed-in user's own INDstocks connection. providerOn: an admin has switched INDstocks on in Common. tokenSet: a token is saved (never the token). status is "ok" or "failed" from the last test, null when never tested.
+// The signed-in user's own INDstocks connection. providerOn: an admin has switched INDstocks on in Common. tokenSet: a token is saved (never the token). clientIdSet, mpinSet, totpSet: those details are saved; autoSignIn: all three are saved, so the server signs in by itself each day. status is "ok" or "failed" from the last test, null when never tested.
 public class IndstocksStatusDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 
 	private boolean providerOn;
 	private boolean tokenSet;
+	private boolean clientIdSet;
+	private boolean mpinSet;
+	private boolean totpSet;
+	private boolean autoSignIn;
 	private String status;
 	private Timestamp checkedAt;
 
@@ -27,6 +31,38 @@ public class IndstocksStatusDto implements Serializable {
 
 	public void setTokenSet(boolean tokenSet) {
 		this.tokenSet = tokenSet;
+	}
+
+	public boolean isClientIdSet() {
+		return clientIdSet;
+	}
+
+	public void setClientIdSet(boolean clientIdSet) {
+		this.clientIdSet = clientIdSet;
+	}
+
+	public boolean isMpinSet() {
+		return mpinSet;
+	}
+
+	public void setMpinSet(boolean mpinSet) {
+		this.mpinSet = mpinSet;
+	}
+
+	public boolean isTotpSet() {
+		return totpSet;
+	}
+
+	public void setTotpSet(boolean totpSet) {
+		this.totpSet = totpSet;
+	}
+
+	public boolean isAutoSignIn() {
+		return autoSignIn;
+	}
+
+	public void setAutoSignIn(boolean autoSignIn) {
+		this.autoSignIn = autoSignIn;
 	}
 
 	public String getStatus() {
