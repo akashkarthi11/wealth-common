@@ -11,6 +11,9 @@ public class UpstoxStatusDto implements Serializable {
 	private boolean providerOn;
 	private boolean apiKeySet;
 	private boolean secretSet;
+	private boolean pinSet;
+	private boolean totpSet;
+	private boolean autoSignIn;
 	private String redirectUri;
 	private boolean signedIn;
 	private String loginUrl;
@@ -97,5 +100,30 @@ public class UpstoxStatusDto implements Serializable {
 
 	public void setFetchAt(Timestamp fetchAt) {
 		this.fetchAt = fetchAt;
+	}
+
+	public boolean isPinSet() {
+		return pinSet;
+	}
+
+	public void setPinSet(boolean pinSet) {
+		this.pinSet = pinSet;
+	}
+
+	public boolean isTotpSet() {
+		return totpSet;
+	}
+
+	public void setTotpSet(boolean totpSet) {
+		this.totpSet = totpSet;
+	}
+
+	// The key, the PIN and the TOTP secret are saved and Upstox has not refused them: the server signs in by itself each day.
+	public boolean isAutoSignIn() {
+		return autoSignIn;
+	}
+
+	public void setAutoSignIn(boolean autoSignIn) {
+		this.autoSignIn = autoSignIn;
 	}
 }
