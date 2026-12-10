@@ -3,7 +3,7 @@ package com.wealth.common.model.dto.admin;
 import java.io.Serializable;
 import java.sql.Timestamp;
 
-// The signed-in user's own INDstocks connection. providerOn: an admin has switched INDstocks on in Common. tokenSet: a token is saved (never the token). clientIdSet, mpinSet, totpSet: those details are saved; autoSignIn: all three are saved, so the server signs in by itself each day. status is "ok" or "failed" from the last test, null when never tested.
+// The signed-in user's own INDstocks connection. providerOn: an admin has switched INDstocks on in Common. tokenSet: a token is saved (never the token). clientIdSet, mpinSet, totpSet: those details are saved; autoSignIn: all three are saved, so the server signs in by itself each day. fetchAt and fetchNote: the last holdings fetch and its result. status is "ok" or "failed" from the last test, null when never tested.
 public class IndstocksStatusDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -14,6 +14,8 @@ public class IndstocksStatusDto implements Serializable {
 	private boolean mpinSet;
 	private boolean totpSet;
 	private boolean autoSignIn;
+	private Timestamp fetchAt;
+	private String fetchNote;
 	private String status;
 	private Timestamp checkedAt;
 
@@ -63,6 +65,22 @@ public class IndstocksStatusDto implements Serializable {
 
 	public void setAutoSignIn(boolean autoSignIn) {
 		this.autoSignIn = autoSignIn;
+	}
+
+	public Timestamp getFetchAt() {
+		return fetchAt;
+	}
+
+	public void setFetchAt(Timestamp fetchAt) {
+		this.fetchAt = fetchAt;
+	}
+
+	public String getFetchNote() {
+		return fetchNote;
+	}
+
+	public void setFetchNote(String fetchNote) {
+		this.fetchNote = fetchNote;
 	}
 
 	public String getStatus() {
