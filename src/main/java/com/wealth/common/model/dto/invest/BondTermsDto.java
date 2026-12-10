@@ -22,6 +22,8 @@ public class BondTermsDto implements Serializable {
 	private String couponType;
 	// monthly, quarterly, half_yearly, yearly or on_maturity.
 	private String payoutFrequency;
+	// The day of the month the interest is paid (1 to 31); empty: the dates are counted back from the maturity date.
+	private Integer payoutDay;
 	// actual_actual (a period with a 29 February counts a 366-day year) or actual_365.
 	private String dayCount;
 	private String issueDate;
@@ -33,6 +35,8 @@ public class BondTermsDto implements Serializable {
 	private String seniority;
 	private String rating;
 	private String ratingAgency;
+	// The parts of the principal when repayment is in_parts; empty otherwise.
+	private List<BondPartDto> parts = new ArrayList<>();
 	// The pages the terms were read from.
 	private List<String> sourceUrls = new ArrayList<>();
 	// When the owner last saved these terms; null until then.
@@ -148,6 +152,22 @@ public class BondTermsDto implements Serializable {
 
 	public void setRatingAgency(String ratingAgency) {
 		this.ratingAgency = ratingAgency;
+	}
+
+	public Integer getPayoutDay() {
+		return payoutDay;
+	}
+
+	public void setPayoutDay(Integer payoutDay) {
+		this.payoutDay = payoutDay;
+	}
+
+	public List<BondPartDto> getParts() {
+		return parts;
+	}
+
+	public void setParts(List<BondPartDto> parts) {
+		this.parts = parts;
 	}
 
 	public List<String> getSourceUrls() {
