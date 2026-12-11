@@ -21,6 +21,7 @@ public class MovieDto implements Serializable {
 	private String errorText;
 	private String archivedAt;
 	private String createdAt;
+	private String ownerName;
 
 	public String getId() {
 		return id;
@@ -132,5 +133,13 @@ public class MovieDto implements Serializable {
 
 	public void setCreatedAt(String createdAt) {
 		this.createdAt = createdAt;
+	}
+
+	public String getOwnerName() {
+		return ownerName;
+	}
+
+	public void setOwnerName(String ownerName) {
+		this.ownerName = ownerName;
 	}
 }
