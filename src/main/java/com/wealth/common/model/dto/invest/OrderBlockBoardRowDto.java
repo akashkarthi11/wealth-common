@@ -25,6 +25,7 @@ public class OrderBlockBoardRowDto implements Serializable {
 	private Double supportHigh;
 	private Double resistanceLow;
 	private Double resistanceHigh;
+	private Double atrPct;
 	private String scannedAt;
 
 	public String getSymbol() {
@@ -177,5 +178,13 @@ public class OrderBlockBoardRowDto implements Serializable {
 
 	public void setScannedAt(String scannedAt) {
 		this.scannedAt = scannedAt;
+	}
+
+	public Double getAtrPct() {
+		return atrPct;
+	}
+
+	public void setAtrPct(Double atrPct) {
+		this.atrPct = atrPct;
 	}
 }
