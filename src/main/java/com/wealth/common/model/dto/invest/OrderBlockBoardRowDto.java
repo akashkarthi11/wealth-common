@@ -26,6 +26,12 @@ public class OrderBlockBoardRowDto implements Serializable {
 	private Double resistanceLow;
 	private Double resistanceHigh;
 	private Double atrPct;
+	// The AI agent's check (confirm, caution or reject), its confidence, rationale, the indicators it relied on as JSON text, and the day it was made; null until verified.
+	private String aiVerdict;
+	private Integer aiConfidence;
+	private String aiRationale;
+	private String aiDetail;
+	private String aiVerifiedOn;
 	private String weekBias;
 	private Double weekSupportLow;
 	private Double weekSupportHigh;
@@ -187,6 +193,46 @@ public class OrderBlockBoardRowDto implements Serializable {
 
 	public void setScannedAt(String scannedAt) {
 		this.scannedAt = scannedAt;
+	}
+
+	public String getAiVerdict() {
+		return aiVerdict;
+	}
+
+	public void setAiVerdict(String aiVerdict) {
+		this.aiVerdict = aiVerdict;
+	}
+
+	public Integer getAiConfidence() {
+		return aiConfidence;
+	}
+
+	public void setAiConfidence(Integer aiConfidence) {
+		this.aiConfidence = aiConfidence;
+	}
+
+	public String getAiRationale() {
+		return aiRationale;
+	}
+
+	public void setAiRationale(String aiRationale) {
+		this.aiRationale = aiRationale;
+	}
+
+	public String getAiDetail() {
+		return aiDetail;
+	}
+
+	public void setAiDetail(String aiDetail) {
+		this.aiDetail = aiDetail;
+	}
+
+	public String getAiVerifiedOn() {
+		return aiVerifiedOn;
+	}
+
+	public void setAiVerifiedOn(String aiVerifiedOn) {
+		this.aiVerifiedOn = aiVerifiedOn;
 	}
 
 	public Double getAtrPct() {
