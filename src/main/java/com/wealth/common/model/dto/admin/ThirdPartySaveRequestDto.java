@@ -16,6 +16,16 @@ public class ThirdPartySaveRequestDto implements Serializable {
 	// The other login values by name (Angel One: clientCode, pin, totpSecret, macAddress); an empty one keeps what is saved.
 	private java.util.Map<String, String> extra;
 	private boolean autoFetch;
+	// Only for provider ai-agent: the saved key of another ai-agent-* row is copied onto it (the key itself never travels).
+	private String copyKeyFrom;
+
+	public String getCopyKeyFrom() {
+		return copyKeyFrom;
+	}
+
+	public void setCopyKeyFrom(String copyKeyFrom) {
+		this.copyKeyFrom = copyKeyFrom;
+	}
 
 	public String getProvider() {
 		return provider;
