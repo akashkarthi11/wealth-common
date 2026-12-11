@@ -1222,6 +1222,11 @@ public class BaseError {
 	public static final String ROLE_EXISTS = "6017";
 	public static final String LAST_ADMIN = "6018";
 	public static final String OWN_ROLE = "6019";
+	// Users screen: deactivate and remove (the admin only).
+	public static final String USER_DEACTIVATED = "6120";
+	public static final String OWN_ACCOUNT = "6121";
+	public static final String USER_REMOVE_EMAIL_MISMATCH = "6122";
+	public static final String USER_REMOVE_FAILED = "6123";
 	public static final String ROLE_NAME_INVALID = "6020";
 	public static final String PROVIDER_INVALID = "6021";
 	public static final String PROVIDER_NOT_FOUND = "6022";

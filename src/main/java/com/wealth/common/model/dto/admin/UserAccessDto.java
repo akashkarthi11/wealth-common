@@ -10,6 +10,8 @@ public class UserAccessDto implements Serializable {
 	private String id;
 	private String email;
 	private String role;
+	// False when the admin has deactivated the user: they cannot sign in.
+	private boolean active = true;
 
 	public String getId() {
 		return id;
@@ -33,5 +35,13 @@ public class UserAccessDto implements Serializable {
 
 	public void setRole(String role) {
 		this.role = role;
+	}
+
+	public boolean isActive() {
+		return active;
+	}
+
+	public void setActive(boolean active) {
+		this.active = active;
 	}
 }
