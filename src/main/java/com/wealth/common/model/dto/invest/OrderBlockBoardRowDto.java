@@ -26,6 +26,15 @@ public class OrderBlockBoardRowDto implements Serializable {
 	private Double resistanceLow;
 	private Double resistanceHigh;
 	private Double atrPct;
+	private String weekBias;
+	private Double weekSupportLow;
+	private Double weekSupportHigh;
+	private String weekSupportState;
+	private Double weekSupportDistancePct;
+	private Double weekResistanceLow;
+	private Double weekResistanceHigh;
+	private String weekResistanceState;
+	private Double weekResistanceDistancePct;
 	private String scannedAt;
 
 	public String getSymbol() {
@@ -186,5 +195,77 @@ public class OrderBlockBoardRowDto implements Serializable {
 
 	public void setAtrPct(Double atrPct) {
 		this.atrPct = atrPct;
+	}
+
+	public String getWeekBias() {
+		return weekBias;
+	}
+
+	public void setWeekBias(String weekBias) {
+		this.weekBias = weekBias;
+	}
+
+	public Double getWeekSupportLow() {
+		return weekSupportLow;
+	}
+
+	public void setWeekSupportLow(Double weekSupportLow) {
+		this.weekSupportLow = weekSupportLow;
+	}
+
+	public Double getWeekSupportHigh() {
+		return weekSupportHigh;
+	}
+
+	public void setWeekSupportHigh(Double weekSupportHigh) {
+		this.weekSupportHigh = weekSupportHigh;
+	}
+
+	public String getWeekSupportState() {
+		return weekSupportState;
+	}
+
+	public void setWeekSupportState(String weekSupportState) {
+		this.weekSupportState = weekSupportState;
+	}
+
+	public Double getWeekSupportDistancePct() {
+		return weekSupportDistancePct;
+	}
+
+	public void setWeekSupportDistancePct(Double weekSupportDistancePct) {
+		this.weekSupportDistancePct = weekSupportDistancePct;
+	}
+
+	public Double getWeekResistanceLow() {
+		return weekResistanceLow;
+	}
+
+	public void setWeekResistanceLow(Double weekResistanceLow) {
+		this.weekResistanceLow = weekResistanceLow;
+	}
+
+	public Double getWeekResistanceHigh() {
+		return weekResistanceHigh;
+	}
+
+	public void setWeekResistanceHigh(Double weekResistanceHigh) {
+		this.weekResistanceHigh = weekResistanceHigh;
+	}
+
+	public String getWeekResistanceState() {
+		return weekResistanceState;
+	}
+
+	public void setWeekResistanceState(String weekResistanceState) {
+		this.weekResistanceState = weekResistanceState;
+	}
+
+	public Double getWeekResistanceDistancePct() {
+		return weekResistanceDistancePct;
+	}
+
+	public void setWeekResistanceDistancePct(Double weekResistanceDistancePct) {
+		this.weekResistanceDistancePct = weekResistanceDistancePct;
 	}
 }
