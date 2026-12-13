@@ -22,6 +22,7 @@ public class MovieDto implements Serializable {
 	private String archivedAt;
 	private String createdAt;
 	private String ownerName;
+	private Boolean canManage;
 
 	public String getId() {
 		return id;
@@ -141,5 +142,13 @@ public class MovieDto implements Serializable {
 
 	public void setOwnerName(String ownerName) {
 		this.ownerName = ownerName;
+	}
+
+	public Boolean getCanManage() {
+		return canManage;
+	}
+
+	public void setCanManage(Boolean canManage) {
+		this.canManage = canManage;
 	}
 }
