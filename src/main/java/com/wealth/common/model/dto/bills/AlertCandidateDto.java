@@ -13,6 +13,16 @@ public class AlertCandidateDto implements Serializable {
 	private String description;
 	private BigDecimal amount;
 	private String account;
+	private String linkedOn;
+
+	// The date of the bill this payment is already linked to, or null when it is free.
+	public String getLinkedOn() {
+		return linkedOn;
+	}
+
+	public void setLinkedOn(String linkedOn) {
+		this.linkedOn = linkedOn;
+	}
 
 	public String getTransactionId() {
 		return transactionId;
