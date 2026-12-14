@@ -9,6 +9,7 @@ public class MovieDto implements Serializable {
 
 	private String id;
 	private String title;
+	private String youtubeId;
 	private String fileName;
 	private String contentType;
 	private long sizeBytes;
@@ -150,5 +151,14 @@ public class MovieDto implements Serializable {
 
 	public void setCanManage(Boolean canManage) {
 		this.canManage = canManage;
+	}
+
+	// The YouTube video id when this video plays from YouTube instead of a file; empty otherwise.
+	public String getYoutubeId() {
+		return youtubeId;
+	}
+
+	public void setYoutubeId(String youtubeId) {
+		this.youtubeId = youtubeId;
 	}
 }

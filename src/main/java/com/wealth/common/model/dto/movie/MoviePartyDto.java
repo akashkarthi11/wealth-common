@@ -11,6 +11,7 @@ public class MoviePartyDto implements Serializable {
 	private String id;
 	private String movieId;
 	private String movieTitle;
+	private String youtubeId;
 	private String hostId;
 	private String hostName;
 	private String status;
@@ -79,5 +80,14 @@ public class MoviePartyDto implements Serializable {
 
 	public void setMembers(List<MoviePartyMemberDto> members) {
 		this.members = members;
+	}
+
+	// The YouTube video id when this video plays from YouTube instead of a file; empty otherwise.
+	public String getYoutubeId() {
+		return youtubeId;
+	}
+
+	public void setYoutubeId(String youtubeId) {
+		this.youtubeId = youtubeId;
 	}
 }
