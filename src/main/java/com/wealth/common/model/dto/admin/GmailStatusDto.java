@@ -42,6 +42,9 @@ public class GmailStatusDto implements Serializable {
 	private int intervalMinutes;
 	private java.util.List<Integer> intervalOptions = new java.util.ArrayList<>();
 	private boolean jobOn;
+	// The same for the statement read: the user's interval and the intervals an admin allows for it. intervalMinutes and intervalOptions above are the bank alerts read.
+	private int statementIntervalMinutes;
+	private java.util.List<Integer> statementIntervalOptions = new java.util.ArrayList<>();
 	// Every connected mailbox of the user (a user can connect several), and how many they may connect. connected, email, status and checkedAt above describe the first connected one.
 	private java.util.List<GmailMailboxDto> mailboxes = new java.util.ArrayList<>();
 	private int maxMailboxes;
@@ -84,6 +87,22 @@ public class GmailStatusDto implements Serializable {
 
 	public void setIntervalOptions(java.util.List<Integer> intervalOptions) {
 		this.intervalOptions = intervalOptions;
+	}
+
+	public int getStatementIntervalMinutes() {
+		return statementIntervalMinutes;
+	}
+
+	public void setStatementIntervalMinutes(int statementIntervalMinutes) {
+		this.statementIntervalMinutes = statementIntervalMinutes;
+	}
+
+	public java.util.List<Integer> getStatementIntervalOptions() {
+		return statementIntervalOptions;
+	}
+
+	public void setStatementIntervalOptions(java.util.List<Integer> statementIntervalOptions) {
+		this.statementIntervalOptions = statementIntervalOptions;
 	}
 
 	public boolean isJobOn() {
