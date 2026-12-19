@@ -26,6 +26,7 @@ public class TaxSummaryDto implements Serializable {
 	private BigDecimal unsortedAmount;
 	private int unsortedCount;
 	private List<TaxAdvanceDto> advance = new ArrayList<>();
+	private TaxInvestmentsDto investments;
 
 	public int getTaxYear() {
 		return taxYear;
@@ -153,5 +154,13 @@ public class TaxSummaryDto implements Serializable {
 
 	public void setAdvance(List<TaxAdvanceDto> advance) {
 		this.advance = advance;
+	}
+
+	public TaxInvestmentsDto getInvestments() {
+		return investments;
+	}
+
+	public void setInvestments(TaxInvestmentsDto investments) {
+		this.investments = investments;
 	}
 }
