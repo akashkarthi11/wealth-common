@@ -1227,6 +1227,8 @@ public class BaseError {
 	public static final String OWN_ACCOUNT = "6121";
 	public static final String USER_REMOVE_EMAIL_MISMATCH = "6122";
 	public static final String USER_REMOVE_FAILED = "6123";
+	public static final String PASSKEY_FAILED = "6130";
+	public static final String PASSKEY_NOT_FOUND = "6131";
 	public static final String ROLE_NAME_INVALID = "6020";
 	public static final String PROVIDER_INVALID = "6021";
 	public static final String PROVIDER_NOT_FOUND = "6022";
@@ -1310,6 +1312,8 @@ public class BaseError {
 	public static final String KAFKA_CLUSTER_NOT_FOUND = "6104";
 	public static final String CLAUDE_WORK_INVALID = "6105";
 	public static final String CLAUDE_WORK_QUEUE_FULL = "6106";
+	public static final String CLAUDE_WORK_NOT_FOUND = "6107";
+	public static final String CLAUDE_WORK_SESSION_BUSY = "6108";
 	
 //		public static final String DIRECT_DEBITS_NOT_FOUND_FOR_STATUS = "2132";
 //		public static final String DATE_NOT_FOUND = "2133";
