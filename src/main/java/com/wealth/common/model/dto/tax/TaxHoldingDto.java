@@ -8,6 +8,9 @@ public class TaxHoldingDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 
+	private String accountId;
+	private String instrumentId;
+	private String longTermFrom;
 	private String symbol;
 	private String name;
 	private String assetClass;
@@ -115,5 +118,29 @@ public class TaxHoldingDto implements Serializable {
 
 	public void setTerm(String term) {
 		this.term = term;
+	}
+
+	public String getAccountId() {
+		return accountId;
+	}
+
+	public void setAccountId(String accountId) {
+		this.accountId = accountId;
+	}
+
+	public String getInstrumentId() {
+		return instrumentId;
+	}
+
+	public void setInstrumentId(String instrumentId) {
+		this.instrumentId = instrumentId;
+	}
+
+	public String getLongTermFrom() {
+		return longTermFrom;
+	}
+
+	public void setLongTermFrom(String longTermFrom) {
+		this.longTermFrom = longTermFrom;
 	}
 }
