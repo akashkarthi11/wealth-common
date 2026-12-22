@@ -9,6 +9,7 @@ public class JobFeedPostingDto implements Serializable {
 
 	private String id;
 	private String sourceId;
+	private String source;
 	private String title;
 	private String company;
 	private String location;
@@ -20,6 +21,8 @@ public class JobFeedPostingDto implements Serializable {
 	public void setId(String id) { this.id = id; }
 	public String getSourceId() { return sourceId; }
 	public void setSourceId(String sourceId) { this.sourceId = sourceId; }
+	public String getSource() { return source; }
+	public void setSource(String source) { this.source = source; }
 	public String getTitle() { return title; }
 	public void setTitle(String title) { this.title = title; }
 	public String getCompany() { return company; }
