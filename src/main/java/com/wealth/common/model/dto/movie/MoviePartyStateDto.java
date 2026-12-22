@@ -3,7 +3,7 @@ package com.wealth.common.model.dto.movie;
 import java.io.Serializable;
 import java.util.List;
 
-// The live state every viewer follows: playing or paused at positionSec as of serverTimeMs; version rises with every play, pause or seek; viewers counts who is connected; me, peers and signals carry the voice set-up (signals are handed over once, on the state call).
+// The live state every viewer follows: playing or paused at positionSec as of serverTimeMs; version rises with every play, pause or seek; viewers counts who is connected; me, peers and signals carry the voice set-up (signals are handed over once, on the state call); source is the host's choice for everyone (direct or site), empty until the host picks one.
 public class MoviePartyStateDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -20,6 +20,15 @@ public class MoviePartyStateDto implements Serializable {
 	private String me;
 	private List<String> peers;
 	private List<MoviePartySignalDto> signals;
+	private String source;
+
+	public String getSource() {
+		return source;
+	}
+
+	public void setSource(String source) {
+		this.source = source;
+	}
 
 	public String getPartyId() {
 		return partyId;
