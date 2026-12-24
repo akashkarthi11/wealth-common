@@ -2,7 +2,8 @@ package com.wealth.common.model.dto.transaction;
 
 import java.io.Serializable;
 
-// Change the category of one transaction; makeRule remembers it for the payee, alsoPast changes the earlier ones of that payee and kind.
+// Change the category of one transaction; makeRule remembers it for the payee, alsoPast changes the earlier ones of that payee.
+// kind (optional) is the group a money-out payment goes to: expense (Spending) or investment (Investments).
 public class CategorySetRequestDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -11,6 +12,7 @@ public class CategorySetRequestDto implements Serializable {
 	private String category;
 	private boolean makeRule;
 	private boolean alsoPast;
+	private String kind;
 
 	public String getId() {
 		return id;
@@ -42,5 +44,13 @@ public class CategorySetRequestDto implements Serializable {
 
 	public void setAlsoPast(boolean alsoPast) {
 		this.alsoPast = alsoPast;
+	}
+
+	public String getKind() {
+		return kind;
+	}
+
+	public void setKind(String kind) {
+		this.kind = kind;
 	}
 }

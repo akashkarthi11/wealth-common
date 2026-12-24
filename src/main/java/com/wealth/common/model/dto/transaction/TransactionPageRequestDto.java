@@ -13,6 +13,8 @@ public class TransactionPageRequestDto implements Serializable {
 	private String kind;
 	// Only this category (exactly as the dashboard names it); empty = every category.
 	private String category;
+	// true: only the transactions that still carry an import default instead of a category.
+	private Boolean uncategorised;
 	private String accountId;
 	private String from;
 	private String to;
@@ -23,6 +25,14 @@ public class TransactionPageRequestDto implements Serializable {
 
 	public void setCursor(String cursor) {
 		this.cursor = cursor;
+	}
+
+	public Boolean getUncategorised() {
+		return uncategorised;
+	}
+
+	public void setUncategorised(Boolean uncategorised) {
+		this.uncategorised = uncategorised;
 	}
 
 	public Integer getSize() {

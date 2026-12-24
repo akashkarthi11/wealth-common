@@ -3,6 +3,7 @@ package com.wealth.common.model.dto.transaction;
 import java.io.Serializable;
 
 // Rename a category of one kind for every transaction and rule of the caller; when the new name already exists the two become one (a merge).
+// toKind (optional) also moves it to the other money-out group: expense (Spending) or investment (Investments).
 public class CategoryRenameRequestDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -10,6 +11,7 @@ public class CategoryRenameRequestDto implements Serializable {
 	private String kind;
 	private String from;
 	private String to;
+	private String toKind;
 
 	public String getKind() {
 		return kind;
@@ -33,5 +35,13 @@ public class CategoryRenameRequestDto implements Serializable {
 
 	public void setTo(String to) {
 		this.to = to;
+	}
+
+	public String getToKind() {
+		return toKind;
+	}
+
+	public void setToKind(String toKind) {
+		this.toKind = toKind;
 	}
 }

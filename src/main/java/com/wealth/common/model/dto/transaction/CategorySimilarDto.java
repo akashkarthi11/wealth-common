@@ -1,6 +1,8 @@
 package com.wealth.common.model.dto.transaction;
 
 import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
 
 // What changing this transaction's category could reach: its payee key, the earlier ones of that payee and kind, and the rule in force.
 public class CategorySimilarDto implements Serializable {
@@ -13,6 +15,8 @@ public class CategorySimilarDto implements Serializable {
 	private String ruleCategory;
 	// true when the category belongs to another ledger and cannot be changed
 	private boolean locked;
+	// the categories this transaction can be given, the most used first, each with its group
+	private List<CategoryNameDto> names = new ArrayList<>();
 
 	public String getPayee() {
 		return payee;
@@ -44,5 +48,13 @@ public class CategorySimilarDto implements Serializable {
 
 	public void setLocked(boolean locked) {
 		this.locked = locked;
+	}
+
+	public List<CategoryNameDto> getNames() {
+		return names;
+	}
+
+	public void setNames(List<CategoryNameDto> names) {
+		this.names = names;
 	}
 }
