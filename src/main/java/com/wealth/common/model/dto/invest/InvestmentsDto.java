@@ -21,6 +21,8 @@ public class InvestmentsDto implements Serializable {
 	// The cash in the broker accounts as the broker last reported it (an estimate; it may include margin) and when. Not part of the holdings value or net worth. Null when none.
 	private BigDecimal cash;
 	private java.sql.Timestamp cashAsOf;
+	// The same cash, one row per broker account; null in a copy cached before this field existed.
+	private List<BrokerCashDto> brokerCash;
 	private List<HoldingDto> holdings;
 
 	public BigDecimal getInvested() {
@@ -85,6 +87,14 @@ public class InvestmentsDto implements Serializable {
 
 	public void setCashAsOf(java.sql.Timestamp cashAsOf) {
 		this.cashAsOf = cashAsOf;
+	}
+
+	public List<BrokerCashDto> getBrokerCash() {
+		return brokerCash;
+	}
+
+	public void setBrokerCash(List<BrokerCashDto> brokerCash) {
+		this.brokerCash = brokerCash;
 	}
 
 	public List<HoldingDto> getHoldings() {
