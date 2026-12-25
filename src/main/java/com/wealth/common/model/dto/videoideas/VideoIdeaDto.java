@@ -21,6 +21,8 @@ public class VideoIdeaDto implements Serializable {
 	private String foundOn;
 	private String plannedOn;
 	private String videoId;
+	// When YouTube makes the uploaded video public, as a UTC time (2026-12-26T12:30:00Z); empty when no time was set.
+	private String publishAt;
 	private VideoIdeaTrendDto trend;
 	private List<VideoIdeaSourceDto> sources = new ArrayList<>();
 
@@ -46,6 +48,8 @@ public class VideoIdeaDto implements Serializable {
 	public void setPlannedOn(String plannedOn) { this.plannedOn = plannedOn; }
 	public String getVideoId() { return videoId; }
 	public void setVideoId(String videoId) { this.videoId = videoId; }
+	public String getPublishAt() { return publishAt; }
+	public void setPublishAt(String publishAt) { this.publishAt = publishAt; }
 	public VideoIdeaTrendDto getTrend() { return trend; }
 	public void setTrend(VideoIdeaTrendDto trend) { this.trend = trend; }
 	public List<VideoIdeaSourceDto> getSources() { return sources; }
