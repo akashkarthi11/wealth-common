@@ -1,6 +1,7 @@
 package com.wealth.common.model.dto.videoideas;
 
 import java.io.Serializable;
+import java.util.List;
 
 // How much a video idea is in demand now, as counted facts and the level worked out from them. level: high, medium or low; score is what it was worked out from.
 // videoData = the YouTube figures are part of it (a YouTube key is set); without it the level comes from the news alone and the YouTube fields are empty.
@@ -30,6 +31,8 @@ public class VideoIdeaTrendDto implements Serializable {
 	private String topVideoChannel;
 	private String topVideoUrl;
 	private Long topVideoViews;
+	// The search phrases the counts were made with, kept so a count can be traced; null on a trend saved before they were kept.
+	private List<String> keywords;
 
 	public String getLevel() { return level; }
 	public void setLevel(String level) { this.level = level; }
@@ -63,4 +66,6 @@ public class VideoIdeaTrendDto implements Serializable {
 	public void setTopVideoUrl(String topVideoUrl) { this.topVideoUrl = topVideoUrl; }
 	public Long getTopVideoViews() { return topVideoViews; }
 	public void setTopVideoViews(Long topVideoViews) { this.topVideoViews = topVideoViews; }
+	public List<String> getKeywords() { return keywords; }
+	public void setKeywords(List<String> keywords) { this.keywords = keywords; }
 }
