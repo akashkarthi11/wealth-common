@@ -5,12 +5,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 // The Video ideas screen: the ideas, the last gathering run and whether one can be started. lastRunAt is a time with its offset (India time).
-// today is the day in India (yyyy-MM-dd): the earliest day an idea can be planned for.
+// today is the day in India (yyyy-MM-dd): the earliest day an idea can be planned for. youtubeReady = a YouTube key is saved and on, so a run also counts what people watch.
 public class VideoIdeasDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 
 	private boolean agentReady;
+	private boolean youtubeReady;
 	private boolean running;
 	private String lastRunAt;
 	private String lastRunStatus;
@@ -23,6 +24,8 @@ public class VideoIdeasDto implements Serializable {
 
 	public boolean isAgentReady() { return agentReady; }
 	public void setAgentReady(boolean agentReady) { this.agentReady = agentReady; }
+	public boolean isYoutubeReady() { return youtubeReady; }
+	public void setYoutubeReady(boolean youtubeReady) { this.youtubeReady = youtubeReady; }
 	public boolean isRunning() { return running; }
 	public void setRunning(boolean running) { this.running = running; }
 	public String getLastRunAt() { return lastRunAt; }

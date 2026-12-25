@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // One idea for an explainer video. status: proposed, approved, rejected, expired, built or uploaded. origin: ai (gathered) or manual (typed by the owner). Days are yyyy-MM-dd.
-// To add an own idea only title, angle, format and plannedOn are read; plannedOn may be empty.
+// To add an own idea only title, angle, format and plannedOn are read; plannedOn may be empty. trend is empty for an own idea and for one gathered before trends were counted.
 public class VideoIdeaDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -21,6 +21,7 @@ public class VideoIdeaDto implements Serializable {
 	private String foundOn;
 	private String plannedOn;
 	private String videoId;
+	private VideoIdeaTrendDto trend;
 	private List<VideoIdeaSourceDto> sources = new ArrayList<>();
 
 	public String getId() { return id; }
@@ -45,6 +46,8 @@ public class VideoIdeaDto implements Serializable {
 	public void setPlannedOn(String plannedOn) { this.plannedOn = plannedOn; }
 	public String getVideoId() { return videoId; }
 	public void setVideoId(String videoId) { this.videoId = videoId; }
+	public VideoIdeaTrendDto getTrend() { return trend; }
+	public void setTrend(VideoIdeaTrendDto trend) { this.trend = trend; }
 	public List<VideoIdeaSourceDto> getSources() { return sources; }
 	public void setSources(List<VideoIdeaSourceDto> sources) { this.sources = sources == null ? new ArrayList<>() : sources; }
 }
