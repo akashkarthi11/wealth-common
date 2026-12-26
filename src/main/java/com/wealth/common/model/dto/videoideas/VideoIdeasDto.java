@@ -21,6 +21,8 @@ public class VideoIdeasDto implements Serializable {
 	private String note;
 	private String today;
 	private List<VideoIdeaDto> ideas = new ArrayList<>();
+	// The YouTube report and the blog report, each only once it has been counted.
+	private List<ChannelReportDto> reports = new ArrayList<>();
 
 	public boolean isAgentReady() { return agentReady; }
 	public void setAgentReady(boolean agentReady) { this.agentReady = agentReady; }
@@ -44,4 +46,6 @@ public class VideoIdeasDto implements Serializable {
 	public void setToday(String today) { this.today = today; }
 	public List<VideoIdeaDto> getIdeas() { return ideas; }
 	public void setIdeas(List<VideoIdeaDto> ideas) { this.ideas = ideas == null ? new ArrayList<>() : ideas; }
+	public List<ChannelReportDto> getReports() { return reports; }
+	public void setReports(List<ChannelReportDto> reports) { this.reports = reports == null ? new ArrayList<>() : reports; }
 }
