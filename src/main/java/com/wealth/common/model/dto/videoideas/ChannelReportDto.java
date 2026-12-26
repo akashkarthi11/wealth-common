@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // The numbers of the whole YouTube channel or of the blog. source: youtube or blog. items = public videos or posts online; countedAt is a time with its offset (India time).
-// late = the last count is more than a day old. Fields a source does not have are empty: likes and comments on the blog, the Google figures on YouTube.
+// late = the last count is more than a day old. Fields a source does not have are empty: likes, comments and subscribers on the blog, the Google figures on YouTube.
 public class ChannelReportDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -18,6 +18,7 @@ public class ChannelReportDto implements Serializable {
 	private long views7;
 	private Long likes;
 	private Long comments;
+	private Long subscribers;
 	private Long googleClicks;
 	private Long googleShown;
 	// The views each counted day added, oldest first; the first count has no day before it and is left out.
@@ -41,6 +42,8 @@ public class ChannelReportDto implements Serializable {
 	public void setLikes(Long likes) { this.likes = likes; }
 	public Long getComments() { return comments; }
 	public void setComments(Long comments) { this.comments = comments; }
+	public Long getSubscribers() { return subscribers; }
+	public void setSubscribers(Long subscribers) { this.subscribers = subscribers; }
 	public Long getGoogleClicks() { return googleClicks; }
 	public void setGoogleClicks(Long googleClicks) { this.googleClicks = googleClicks; }
 	public Long getGoogleShown() { return googleShown; }
