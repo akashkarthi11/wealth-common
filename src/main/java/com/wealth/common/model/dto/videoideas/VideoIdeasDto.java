@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // The Video ideas screen: the ideas, the last gathering run and whether one can be started. lastRunAt is a time with its offset (India time).
+// channelId is the channel these ideas belong to (empty when the user has none); channels are all of the user's.
 // today is the day in India (yyyy-MM-dd): the earliest day an idea can be planned for. youtubeReady = a YouTube key is saved and on, so a run also counts what people watch.
 public class VideoIdeasDto implements Serializable {
 
@@ -20,6 +21,8 @@ public class VideoIdeasDto implements Serializable {
 	private Integer lastRunKept;
 	private String note;
 	private String today;
+	private String channelId;
+	private List<VideoChannelDto> channels = new ArrayList<>();
 	private List<VideoIdeaDto> ideas = new ArrayList<>();
 	// The YouTube report and the blog report, each only once it has been counted.
 	private List<ChannelReportDto> reports = new ArrayList<>();
@@ -44,6 +47,10 @@ public class VideoIdeasDto implements Serializable {
 	public void setNote(String note) { this.note = note; }
 	public String getToday() { return today; }
 	public void setToday(String today) { this.today = today; }
+	public String getChannelId() { return channelId; }
+	public void setChannelId(String channelId) { this.channelId = channelId; }
+	public List<VideoChannelDto> getChannels() { return channels; }
+	public void setChannels(List<VideoChannelDto> channels) { this.channels = channels == null ? new ArrayList<>() : channels; }
 	public List<VideoIdeaDto> getIdeas() { return ideas; }
 	public void setIdeas(List<VideoIdeaDto> ideas) { this.ideas = ideas == null ? new ArrayList<>() : ideas; }
 	public List<ChannelReportDto> getReports() { return reports; }
