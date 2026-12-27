@@ -7,6 +7,8 @@ import java.util.List;
 // One YouTube channel of a user and what the app keeps for it. languages: codes, the first is the language of the sound.
 // searchWords: the words whose YouTube searches are read (empty = the AI agent's own list). Days are weekdays, 1 = Monday to 7 = Sunday; times are HH:mm in India.
 // Only in the list of channels: ideasToDecide, and the next planned video (nextVideoOn yyyy-MM-dd, nextVideoAt HH:mm; empty when none is planned).
+// The YouTube sign-in the app keeps for the channel is never sent, only its state: youtubeSignin "ok" or "ended" (null = none kept),
+// youtubeRights (upload, manage, numbers), and when it was saved and last checked (yyyy-MM-ddTHH:mm in India).
 public class VideoChannelDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -26,6 +28,10 @@ public class VideoChannelDto implements Serializable {
 	private Integer ideasToDecide;
 	private String nextVideoOn;
 	private String nextVideoAt;
+	private String youtubeSignin;
+	private String youtubeSigninAt;
+	private String youtubeCheckedAt;
+	private List<String> youtubeRights = new ArrayList<>();
 
 	public String getId() { return id; }
 	public void setId(String id) { this.id = id; }
@@ -57,4 +63,12 @@ public class VideoChannelDto implements Serializable {
 	public void setNextVideoOn(String nextVideoOn) { this.nextVideoOn = nextVideoOn; }
 	public String getNextVideoAt() { return nextVideoAt; }
 	public void setNextVideoAt(String nextVideoAt) { this.nextVideoAt = nextVideoAt; }
+	public String getYoutubeSignin() { return youtubeSignin; }
+	public void setYoutubeSignin(String youtubeSignin) { this.youtubeSignin = youtubeSignin; }
+	public String getYoutubeSigninAt() { return youtubeSigninAt; }
+	public void setYoutubeSigninAt(String youtubeSigninAt) { this.youtubeSigninAt = youtubeSigninAt; }
+	public String getYoutubeCheckedAt() { return youtubeCheckedAt; }
+	public void setYoutubeCheckedAt(String youtubeCheckedAt) { this.youtubeCheckedAt = youtubeCheckedAt; }
+	public List<String> getYoutubeRights() { return youtubeRights; }
+	public void setYoutubeRights(List<String> youtubeRights) { this.youtubeRights = youtubeRights == null ? new ArrayList<>() : youtubeRights; }
 }
