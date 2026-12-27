@@ -1227,6 +1227,9 @@ public class BaseError {
 	public static final String OWN_ACCOUNT = "6121";
 	public static final String USER_REMOVE_EMAIL_MISMATCH = "6122";
 	public static final String USER_REMOVE_FAILED = "6123";
+	// Delete my account: refused for the only active admin and for the shared demo account.
+	public static final String ONLY_ADMIN_ACCOUNT = "6124";
+	public static final String DEMO_ACCOUNT_KEPT = "6125";
 	public static final String PASSKEY_FAILED = "6130";
 	public static final String PASSKEY_NOT_FOUND = "6131";
 	public static final String ROLE_NAME_INVALID = "6020";
