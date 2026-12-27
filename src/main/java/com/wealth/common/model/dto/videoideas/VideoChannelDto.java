@@ -6,6 +6,7 @@ import java.util.List;
 
 // One YouTube channel of a user and what the app keeps for it. languages: codes, the first is the language of the sound.
 // searchWords: the words whose YouTube searches are read (empty = the AI agent's own list). Days are weekdays, 1 = Monday to 7 = Sunday; times are HH:mm in India.
+// Only in the list of channels: ideasToDecide, and the next planned video (nextVideoOn yyyy-MM-dd, nextVideoAt HH:mm; empty when none is planned).
 public class VideoChannelDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -22,6 +23,9 @@ public class VideoChannelDto implements Serializable {
 	private List<String> searchWords = new ArrayList<>();
 	private List<Integer> longDays = new ArrayList<>();
 	private List<Integer> shortDays = new ArrayList<>();
+	private Integer ideasToDecide;
+	private String nextVideoOn;
+	private String nextVideoAt;
 
 	public String getId() { return id; }
 	public void setId(String id) { this.id = id; }
@@ -47,4 +51,10 @@ public class VideoChannelDto implements Serializable {
 	public void setLongDays(List<Integer> longDays) { this.longDays = longDays == null ? new ArrayList<>() : longDays; }
 	public List<Integer> getShortDays() { return shortDays; }
 	public void setShortDays(List<Integer> shortDays) { this.shortDays = shortDays == null ? new ArrayList<>() : shortDays; }
+	public Integer getIdeasToDecide() { return ideasToDecide; }
+	public void setIdeasToDecide(Integer ideasToDecide) { this.ideasToDecide = ideasToDecide; }
+	public String getNextVideoOn() { return nextVideoOn; }
+	public void setNextVideoOn(String nextVideoOn) { this.nextVideoOn = nextVideoOn; }
+	public String getNextVideoAt() { return nextVideoAt; }
+	public void setNextVideoAt(String nextVideoAt) { this.nextVideoAt = nextVideoAt; }
 }
