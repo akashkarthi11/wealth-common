@@ -21,6 +21,8 @@ public class VideoChannelDto implements Serializable {
 	private String longTime;
 	private String shortTime;
 	private boolean active;
+	// The channel's videos are animated cartoons; the AI then also gets the cartoon guide.
+	private boolean cartoon;
 	private List<String> languages = new ArrayList<>();
 	private List<String> searchWords = new ArrayList<>();
 	private List<Integer> longDays = new ArrayList<>();
@@ -48,6 +50,8 @@ public class VideoChannelDto implements Serializable {
 	public String getShortTime() { return shortTime; }
 	public void setShortTime(String shortTime) { this.shortTime = shortTime; }
 	public boolean isActive() { return active; }
+	public boolean isCartoon() { return cartoon; }
+	public void setCartoon(boolean cartoon) { this.cartoon = cartoon; }
 	public void setActive(boolean active) { this.active = active; }
 	public List<String> getLanguages() { return languages; }
 	public void setLanguages(List<String> languages) { this.languages = languages == null ? new ArrayList<>() : languages; }
