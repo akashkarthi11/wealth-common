@@ -9,6 +9,7 @@ import java.util.List;
 // Only in the list of channels: ideasToDecide, and the next planned video (nextVideoOn yyyy-MM-dd, nextVideoAt HH:mm; empty when none is planned).
 // The YouTube sign-in the app keeps for the channel is never sent, only its state: youtubeSignin "ok" or "ended" (null = none kept),
 // youtubeRights (upload, manage, numbers), and when it was saved and last checked (yyyy-MM-ddTHH:mm in India).
+// The blog: blogOn (a post for each video), the chosen blog (blogId, blogUrl, blogName) and its sign-in state like YouTube's (blogSignin, blogSigninAt, blogCheckedAt).
 public class VideoChannelDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -36,6 +37,15 @@ public class VideoChannelDto implements Serializable {
 	private String youtubeSigninAt;
 	private String youtubeCheckedAt;
 	private List<String> youtubeRights = new ArrayList<>();
+	private boolean blogOn;
+	private String blogId;
+	private String blogUrl;
+	private String blogName;
+	private String blogSignin;
+	private String blogSigninAt;
+	private String blogCheckedAt;
+	// true = the owner's laptop writes this channel's blog posts, so the switch stays off here.
+	private boolean blogLaptop;
 
 	public String getId() { return id; }
 	public void setId(String id) { this.id = id; }
@@ -79,4 +89,20 @@ public class VideoChannelDto implements Serializable {
 	public void setYoutubeCheckedAt(String youtubeCheckedAt) { this.youtubeCheckedAt = youtubeCheckedAt; }
 	public List<String> getYoutubeRights() { return youtubeRights; }
 	public void setYoutubeRights(List<String> youtubeRights) { this.youtubeRights = youtubeRights == null ? new ArrayList<>() : youtubeRights; }
+	public boolean isBlogOn() { return blogOn; }
+	public void setBlogOn(boolean blogOn) { this.blogOn = blogOn; }
+	public String getBlogId() { return blogId; }
+	public void setBlogId(String blogId) { this.blogId = blogId; }
+	public String getBlogUrl() { return blogUrl; }
+	public void setBlogUrl(String blogUrl) { this.blogUrl = blogUrl; }
+	public String getBlogName() { return blogName; }
+	public void setBlogName(String blogName) { this.blogName = blogName; }
+	public String getBlogSignin() { return blogSignin; }
+	public void setBlogSignin(String blogSignin) { this.blogSignin = blogSignin; }
+	public String getBlogSigninAt() { return blogSigninAt; }
+	public void setBlogSigninAt(String blogSigninAt) { this.blogSigninAt = blogSigninAt; }
+	public String getBlogCheckedAt() { return blogCheckedAt; }
+	public void setBlogCheckedAt(String blogCheckedAt) { this.blogCheckedAt = blogCheckedAt; }
+	public boolean isBlogLaptop() { return blogLaptop; }
+	public void setBlogLaptop(boolean blogLaptop) { this.blogLaptop = blogLaptop; }
 }

@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // One post of the Rupee Basics blog. onlineAt is a time with its offset (India time); online = that time has come. html is filled only when one post is opened.
+// channelId and channelTitle: the channel whose blog the post is on.
 public class BlogPostDto implements Serializable {
 
 	private static final long serialVersionUID = 1L;
@@ -18,6 +19,8 @@ public class BlogPostDto implements Serializable {
 	private boolean online;
 	private String onlineAt;
 	private String html;
+	private String channelId;
+	private String channelTitle;
 
 	public String getSlug() { return slug; }
 	public void setSlug(String slug) { this.slug = slug; }
@@ -37,4 +40,8 @@ public class BlogPostDto implements Serializable {
 	public void setOnlineAt(String onlineAt) { this.onlineAt = onlineAt; }
 	public String getHtml() { return html; }
 	public void setHtml(String html) { this.html = html; }
+	public String getChannelId() { return channelId; }
+	public void setChannelId(String channelId) { this.channelId = channelId; }
+	public String getChannelTitle() { return channelTitle; }
+	public void setChannelTitle(String channelTitle) { this.channelTitle = channelTitle; }
 }
