@@ -25,6 +25,8 @@ public class VideoChannelDto implements Serializable {
 	private boolean cartoon;
 	private List<String> languages = new ArrayList<>();
 	private List<String> searchWords = new ArrayList<>();
+	// The countries whose people the videos are for, as two letters (IN, US, GB, CA, AU), the main one first. Empty in a save = keep what is stored.
+	private List<String> countries = new ArrayList<>();
 	private List<Integer> longDays = new ArrayList<>();
 	private List<Integer> shortDays = new ArrayList<>();
 	private Integer ideasToDecide;
@@ -57,6 +59,8 @@ public class VideoChannelDto implements Serializable {
 	public void setLanguages(List<String> languages) { this.languages = languages == null ? new ArrayList<>() : languages; }
 	public List<String> getSearchWords() { return searchWords; }
 	public void setSearchWords(List<String> searchWords) { this.searchWords = searchWords == null ? new ArrayList<>() : searchWords; }
+	public List<String> getCountries() { return countries; }
+	public void setCountries(List<String> countries) { this.countries = countries == null ? new ArrayList<>() : countries; }
 	public List<Integer> getLongDays() { return longDays; }
 	public void setLongDays(List<Integer> longDays) { this.longDays = longDays == null ? new ArrayList<>() : longDays; }
 	public List<Integer> getShortDays() { return shortDays; }
