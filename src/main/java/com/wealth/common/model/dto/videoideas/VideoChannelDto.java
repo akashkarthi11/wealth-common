@@ -46,6 +46,11 @@ public class VideoChannelDto implements Serializable {
 	private String blogCheckedAt;
 	// true = the owner's laptop writes this channel's blog posts, so the switch stays off here.
 	private boolean blogLaptop;
+	// The blog's SEO, done by the app: the topics a post may carry (empty = any), whether the blog sign-in also reaches Google Search,
+	// and what the last run found (null = no run yet).
+	private List<String> blogTopics = new ArrayList<>();
+	private boolean blogSearch;
+	private ChannelBlogSeoDto blogSeo;
 
 	public String getId() { return id; }
 	public void setId(String id) { this.id = id; }
@@ -105,4 +110,10 @@ public class VideoChannelDto implements Serializable {
 	public void setBlogCheckedAt(String blogCheckedAt) { this.blogCheckedAt = blogCheckedAt; }
 	public boolean isBlogLaptop() { return blogLaptop; }
 	public void setBlogLaptop(boolean blogLaptop) { this.blogLaptop = blogLaptop; }
+	public List<String> getBlogTopics() { return blogTopics; }
+	public void setBlogTopics(List<String> blogTopics) { this.blogTopics = blogTopics == null ? new ArrayList<>() : blogTopics; }
+	public boolean isBlogSearch() { return blogSearch; }
+	public void setBlogSearch(boolean blogSearch) { this.blogSearch = blogSearch; }
+	public ChannelBlogSeoDto getBlogSeo() { return blogSeo; }
+	public void setBlogSeo(ChannelBlogSeoDto blogSeo) { this.blogSeo = blogSeo; }
 }
